@@ -2,7 +2,7 @@ What’s the Difference Between Hue, Tint, Tone, and Shade?
 
 ## Hue
 
-A hue is essentially the three primary colours (red, blue, and yellow) as well as the three secondary colours (orange, green, and purple). These colours are pure, meaning that white or black have not been mixed in with them. Black, white, and grey are considered neutral colours.
+The Hue is a pure range of colors, the three primary colours (red, blue, and yellow) the three secondary colours (orange, green, and purple) as well as the six tertiary colors yellow-orange, red-orange, red-violet, blue-violet, blue-green yellow-green. These colors are pure meaning white or black have not been mixed in with them. Black, white and gray are not considered a Hue and are not a part of the color wheel; they are defined as neutral colors. A Hue contains no added black, white, or gray.
 
 ## Value
 
