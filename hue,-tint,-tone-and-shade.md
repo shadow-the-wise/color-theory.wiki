@@ -28,7 +28,7 @@ Therefore a Shade can range from slightly darker than your original color, all t
 
 Saturation defines the brilliance and intensity of a color. When a pigment hue is “toned,” both white and black (grey) are added to the color to reduce the color’s saturation. In terms of the “additive” light color model, though, saturation works on a scale based on how much or how little other hues are represented in the color.
 
-### Tone (mixed with grey
+### Tone (mixed with grey)
 
 Color Theory defines a True Tone as any Hue or mixture of pure colors with only Gray added. To be precise, this definition considers Gray as truly neutral. In other words, there are no additional pigments in the Gray other than White plus Black. A neutral mixture of Gray,  no matter how light or dark, will tone down the intensity of any color. As a general warning, be careful with how much Gray you mix in. Too much Gray dulls the color so much, it becomes impossible to get the brilliance back.
 
