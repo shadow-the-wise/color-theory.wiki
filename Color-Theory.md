@@ -1,10 +1,10 @@
 Colors are to be understood as human perceptions—not absolute qualities—of wavelengths of light. By systematically categorizing colors, we defined three groups:
 
-Primary (red, blue, yellow)
+* Primary (red, blue, yellow)
 
-Secondary (mixes of primary colors)
+* Secondary (mixes of primary colors)
 
-Tertiary (or intermediate – mixes of primary and secondary colors)
+* Tertiary (or intermediate – mixes of primary and secondary colors)
 
 ## Color Table
 
