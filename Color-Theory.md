@@ -21,4 +21,4 @@ Tertiary colors are the resulting color formed when an equal amount of a primary
 
 ## Understanding Color Combinations
 
-A simple way to look at each of the 4 color sets is as a Category, mixed together and inheriting the colors of the last set. The ajdacent colors joined together then make the next category.
+A simple way to look at each of the 4 color sets is as a category, mixed together and inheriting the colors of the last set. The adjacent colors joined together then make the next category.
