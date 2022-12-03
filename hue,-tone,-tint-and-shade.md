@@ -12,7 +12,7 @@ The Hue is a pure range of colors, the three primary colours (red, blue, and yel
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tint.png"
 alt="drawing" height="300px" width="100%" align="center" />
 
-A Tint is sometimes also called a Pastel. But to be  precise, Color Theory defines a True Tint as any Hue or mixture of <a href="#pure_color" id="pure_colorref"><sup>[1]</sup></a> pure colors with only White added.
+A Tint is sometimes also called a Pastel. But to be  precise, Color Theory defines a True Tint as any Hue or mixture of  pure colors<a href="#pure_color" id="pure_colorref"><sup>[1]</sup></a> with only White added.
 
 A Tint lightens the color, but it doesn't make it brighter. Even though the color may appear brighter, in actual fact it  is not. In other words, it remains exactly the same color, only a paler version. Furthermore, even a small amount of White added to a color, transforms it into a Tint.
 
@@ -46,4 +46,4 @@ Generally speaking, almost every color we see in our day-to-day world has been t
 
 ## references
 
-<a id="pure_color" href="#pure_colorref"><sup>[1]</sup></a>In music theory, a diatonic scale is any scale that includes five whole steps (whole tones) and two half steps (semitones) in each octave, in which the two half steps are separated from each other by either two or three whole steps, depending on their position in the scale. 
+<a id="pure_color" href="#pure_colorref"><sup>[1]</sup></a>A color or hue that is unmixed with other hues.
