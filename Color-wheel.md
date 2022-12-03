@@ -1,7 +1,8 @@
 ## Colors of the color wheel
 
 ### Trichromatic model
-Most color wheels are based on three primary colors, three secondary colors, and the six intermediates formed by mixing a primary with a secondary, known as tertiary colors, for a total of 12 main divisions; some add more intermediates, for 24 named colors. They make use of the trichromatic model of color (having or using three colours).
+
+Most color wheels are based on three primary colors. The Trichromatic model of color deriving its name from (having or using three colors). There are also three secondary colors, and six intermediates formed by mixing a primary with a secondary, known as tertiary colors. The mixing of adjacent tertiary colors form an additional set of intermediates comprising 24 named colors.
 
 ## Subtractive
 
