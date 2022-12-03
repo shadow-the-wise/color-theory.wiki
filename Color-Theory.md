@@ -61,6 +61,9 @@ Tertiary colors are the resulting color formed when an equal amount of a primary
 color must be beside each other on the color wheel. For example, a mixture of 50-percent red and 50-percent orange would result in the 
 tertiary color of vermillion.
 
+## Quaternary
+
+
 
 ## Understanding Color Combinations
 
