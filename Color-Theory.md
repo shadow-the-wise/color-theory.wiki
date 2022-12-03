@@ -8,6 +8,8 @@ alt="drawing" height="500px" width="100%" align="center" />
 
 ## RYB Primary Colors
 
+[primary](https://github.com/shadow-the-wise/color-theory/blob/master/images/primary.png)
+
 The three most basic shades — red, blue, and yellow — are the primary colors (hence the name RYB). By combining primary colors, you can create every other possible hue. Mixing two primary colors gives you a third, entirely new color (a secondary color). There are no colors you can combine, however, to get one of the primary colors. 
 
 ## Secondary Colors
