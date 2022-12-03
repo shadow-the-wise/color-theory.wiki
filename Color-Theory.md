@@ -2,7 +2,7 @@
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-mix.png"
-alt="drawing" height="500px" width="80%" align="center" />
+alt="drawing" height="500px" width="100%" align="center" />
 
 </p>
 
