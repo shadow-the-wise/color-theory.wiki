@@ -36,9 +36,9 @@ Saturation defines the brilliance and intensity of a color. When a pigment hue i
 
 ### Tone (mixed with grey)
 
-Color Theory defines a True Tone as any Hue or mixture of pure colors<a href="#pure_color" id="pure_color_ref"><sup>[1]</sup></a> with only Gray added. To be precise, this definition considers Gray as truly neutral. There are no additional pigments in the Gray other than White and Black, which when mixed 50% - 50% make grey. A neutral mixture of Gray,  no matter how light or dark, will tone down the intensity of any color. Toned colors are generally considered more pleasing to the eye.
+Color Theory defines a True Tone as any Hue or mixture of pure colors<a href="#pure_color" id="pure_color_ref"><sup>[1]</sup></a> with only Gray added. To be precise, this definition considers Gray as truly neutral. There are no additional pigments in the Gray other than White and Black, which when mixed 50% - 50% make grey. 
 
-Generally speaking, almost every color we see in our day-to-day world has been toned to some degree. 
+A neutral mixture of Gray, no matter how light or dark, will tone down the intensity of any color. Toned colors are generally considered more pleasing to the eye. Generally speaking, almost every color we see in our day-to-day world has been toned to some degree. 
 
 ## references
 
