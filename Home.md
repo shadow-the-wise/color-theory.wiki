@@ -1,1 +1,1 @@
-Welcome to the color-theory wiki!
+In the visual arts, color theory is the body of practical guidance for [color](https://en.wikipedia.org/wiki/Color) mixing and the visual effects of a specific color combination. Color terminology based on the [color wheel](https://en.wikipedia.org/wiki/Color_wheel) and its [geometry](https://en.wikipedia.org/wiki/Geometry) separates colors into [primary color](https://en.wikipedia.org/wiki/Primary_color), [secondary color](https://en.wikipedia.org/wiki/Secondary_color), and [tertiary color](https://en.wikipedia.org/wiki/Tertiary_color).
