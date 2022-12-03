@@ -1,4 +1,6 @@
-# Color Table
+There are three types of color mixing: additive, subtractive, and average. In first two cases, mixing is typically described in terms of three [primary colors](https://en.wikipedia.org/wiki/Primary_color) and three [secondary colors](https://en.wikipedia.org/wiki/Secondary_colors) (colors made by mixing two of the three primary colors in equal amounts). Subtractive mixing with all three primaries will result in [black](https://en.wikipedia.org/wiki/Black), while additive mixing with all three primaries will result in [white](https://en.wikipedia.org/wiki/White).
+
+## Color Table
 
 <p align="center">
 
