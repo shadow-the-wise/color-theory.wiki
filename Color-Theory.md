@@ -38,20 +38,20 @@ The basis of creating secondary colors is to start with the three primary colors
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/primary.png"
 alt="drawing" height="100px" width="20%" align="left" />
-&nbsp;&nbsp;
+&nbsp;
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/secondary.png"
-alt="drawing" height="100px" width="20%" align="left" />
+alt="drawing" height="100px" width="20%"  />
 </p>
-&nbsp;&nbsp;
+</br>
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tertiary-1.png"
-alt="drawing" height="100px" width="20%" align="left" />
+alt="drawing" height="100px" width="20%"  />
 &nbsp;&nbsp;
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tertiary-2.png"
-alt="drawing" height="100px" width="20%" align="left" />
-
+alt="drawing" height="100px" width="20%"  />
+</br>
 
 Tertiary colors are the resulting color formed when an equal amount of a primary and a secondary color are mixed. The primary and secondary 
 color must be beside each other on the color wheel. For example, a mixture of 50-percent red and 50-percent orange would result in the 
