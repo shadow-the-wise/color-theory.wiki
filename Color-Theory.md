@@ -38,7 +38,7 @@ The basis of creating secondary colors is to start with the three primary colors
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/primary.png"
 alt="drawing" height="100px" width="20%" align="left" />
-&nbsp;
+
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/secondary.png"
 alt="drawing" height="100px" width="20%"  />
