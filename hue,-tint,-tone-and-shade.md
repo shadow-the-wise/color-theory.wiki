@@ -10,7 +10,7 @@ A hue is essentially the three primary colours (red, blue, and yellow) as well a
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tint.png"
-alt="drawing" height="500px" width="100%" align="center" />
+alt="drawing" height="300px" width="100%" align="center" />
 
 A Tint is sometimes also called a Pastel. But to be  precise, Color Theory defines a True Tint as any Hue or mixture of pure colors with only White added.
 
@@ -24,7 +24,7 @@ In addition, a true Tint contains no Gray. To create a true Tint, simply add Whi
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shade.png"
-alt="drawing" height="500px" width="100%" align="center" />
+alt="drawing" height="300px" width="100%" align="center" />
 
 Color Theory defines a True Shade​ as any pure Hue or mixture of pure colors with only Black added. In other words, it contains absolutely no White or Gray.
 
