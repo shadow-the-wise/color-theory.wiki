@@ -23,7 +23,7 @@ The three most basic shades — red, blue, and yellow — are the primary colors
 <p align="center">
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/secondar.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/secondary.png"
 alt="drawing" height="100px" width="25%" align="center" />
 
 </p>
