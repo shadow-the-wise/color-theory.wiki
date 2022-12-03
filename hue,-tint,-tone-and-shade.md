@@ -18,6 +18,12 @@ In addition, a true Tint contains no Gray. To create a true Tint, simply add Whi
 
 ### Shade (mixed with black)
 
+Color Theory defines a True Shade​ as any pure Hue or mixture of pure colors with only Black added. In other words, it contains absolutely no White or Gray.
+
+A Shade darkens the color. It remains the same Hue only a darker version. As has been noted above, even a small amount of White or Gray added to a color, transforms it into a Tone.
+
+Therefore a Shade can range from slightly darker than your original color, all the way to nearly Black with barely any of the color mixed in.
+
 ## Saturation / Chroma
 
 Saturation defines the brilliance and intensity of a color. When a pigment hue is “toned,” both white and black (grey) are added to the color to reduce the color’s saturation. In terms of the “additive” light color model, though, saturation works on a scale based on how much or how little other hues are represented in the color.
