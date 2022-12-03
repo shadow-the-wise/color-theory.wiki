@@ -63,7 +63,7 @@ tertiary color of vermillion.
 
 ## Quaternary
 
-
+A mixture of two tertiary colors gives a quaternary.
 
 ## Understanding Color Combinations
 
