@@ -35,7 +35,6 @@ The basis of creating secondary colors is to start with the three primary colors
 
 ## Tertiary Color
 
-
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/primary.png"
 alt="drawing" height="100px" width="20%" align="left" />
@@ -52,7 +51,6 @@ alt="drawing" height="100px" width="20%" align="left" />
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tertiary-2.png"
 alt="drawing" height="100px" width="20%" align="left" />
-
 
 
 Tertiary colors are the resulting color formed when an equal amount of a primary and a secondary color are mixed. The primary and secondary 
