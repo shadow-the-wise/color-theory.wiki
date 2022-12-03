@@ -1,0 +1,17 @@
+<p align="center">
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-mix.png"
+alt="drawing" height="500px" width="80%" align="center" />
+
+</p>
+
+## RYB Primary Colors
+
+The three most basic shades — red, blue, and yellow — are the primary colors (hence the name RYB). By combining primary colors, you can create every other possible hue. Mixing two primary colors gives you a third, entirely new color (a secondary color). There are no colors you can combine, however, to get one of the primary colors. 
+
+## Secondary Colors
+
+The basis of creating secondary colors is to start with the three primary colors red, yellow, and blue first. For example, you take two of the primary colors like blue and yellow then combine them to create the color green. To create purple, you blend red and blue, or to create orange, you blend red and yellow. These colors including green, purple, and orange are all secondary colors. When mixing primary colors it is important to take an equal amount of both colors, creating a pure hue that you can then alter. 
+
+## Tertiary Color
