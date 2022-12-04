@@ -14,7 +14,7 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/red.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one red
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-mix.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/green.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one green
 
 <img
