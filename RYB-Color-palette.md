@@ -19,14 +19,6 @@ Colors are to be understood as human perceptions—not absolute qualities—of w
 
 ## RYB Primary Colors
 
-<p align="center">
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/primary.png"
-alt="drawing" height="100px" width="25%" align="center" />
-
-</p>
-
 The three prime colors are:
 
 <img
@@ -44,13 +36,6 @@ alt="drawing" height="24px" width="24px" align="center" />  &nbsp;&nbsp; yellow
 RYB derives its name by abbreviating red, yellow and blue. By combining primary colors, you can create every other possible hue. Mixing two primary colors gives you a third, entirely new color (a secondary color). There are no colors you can combine, however, to get one of the primary colors. 
 
 ## Secondary Colors
-
-<p align="center">
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/secondary.png"
-alt="drawing" height="100px" width="20%" align="center" />
-</p>
 
 Secondary colors are colors formed from mixing two prime colors equally. For example, 
 
