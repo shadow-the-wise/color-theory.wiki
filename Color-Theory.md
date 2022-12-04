@@ -59,15 +59,6 @@ alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; red and
 ## Tertiary Color
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/primary.png"
-alt="drawing" height="100px" width="20%" align="left" />
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/secondary.png"
-alt="drawing" height="100px" width="20%"  />
-</p>
-</br>
-<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tertiary-1.png"
 alt="drawing" height="100px" width="20%"  />
 &nbsp;&nbsp;
