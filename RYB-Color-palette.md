@@ -81,8 +81,8 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/violet.p
 alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; violet
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/magenta.png"
-alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; magenta
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/megenta.png"
+alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; megenta
 
 ## Quaternary
 
