@@ -68,9 +68,8 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/am
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; amber
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/chartreuser.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp;
-chartreuse
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/chartreuse.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; chartreuse
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/teal.png"
