@@ -16,6 +16,8 @@ alt="drawing" height="500px" width="100%" align="center" />
 
 </p>
 
+<br>
+
 ## RYB Primary Colors
 
 <p align="center">
