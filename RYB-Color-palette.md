@@ -69,7 +69,7 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/amber.pn
 alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; amber
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/chartreuse.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/chartreuser.png"
 alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; chartreuse
 
 <img
@@ -82,7 +82,7 @@ alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; violet
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/megenta.png"
-alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; megenta
+alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; magenta
 
 ## Quaternary
 
