@@ -11,18 +11,15 @@ To form a color with RGB, three light beams
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one
-red
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one red
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one
-green
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one green
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one
-blue
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one blue
 
 must be superimposed (for example by emission from a black screen or by reflection from a white screen). Each of the three beams is called a component of that color, and each of them can have an arbitrary intensity, from fully off to fully on, in the mixture.
 
@@ -32,9 +29,17 @@ Zero intensity for each component gives the darkest color (no light, considered 
 
 When one of the components has the strongest intensity, the color is a hue near this primary color (red-ish, green-ish, or blue-ish), and when two components have the same strongest intensity, then the color is a hue of a secondary color (a shade of cyan, magenta or yellow). A secondary color is formed by the sum of two primary colors of equal intensity:
 
--   cyan is green+blue
--   magenta is blue+red
--   yellow is red+green (how can you mix color to make a yellow when yellow i primary????)
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yellow is red+green
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/magenta.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; magenta is blue+red
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan .png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp;  cyan is green+blue
 
 Every secondary color is the complement of one primary color:
 
