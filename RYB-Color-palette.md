@@ -79,11 +79,32 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; teal
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/violet.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; violet
 
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/magenta.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; magenta
+
 
 ## Quaternary
 
 A mixture of two adjacent tertiary colors creates a quaternary or intermediate color.
+
+
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/scarlet.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; scarlet
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/persimmon.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; persimmon
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/orange-peel.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; orange-peel
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/golden-yellow.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; golden-yellow
+
+
+
+
+
 
