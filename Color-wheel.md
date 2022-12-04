@@ -1,4 +1,3 @@
-## Colors of the color wheel
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel.png"
