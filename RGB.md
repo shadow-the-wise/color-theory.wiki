@@ -39,7 +39,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; magenta
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan .png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp;  cyan is green+blue
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; cyan is green+blue
 
 Every secondary color is the complement of one primary color:
 
