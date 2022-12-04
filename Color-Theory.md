@@ -33,9 +33,11 @@ The three prime colors are:
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/red.png"
 alt="drawing" height="24px" width="24px" align="center" />  &nbsp;&nbsp; red 
+
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/blue.png"
 alt="drawing" height="24px" width="24px" align="center" />  &nbsp;&nbsp; blue, 
+
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/yellow.png"
 alt="drawing" height="24px" width="24px" align="center" />  &nbsp;&nbsp; yellow
