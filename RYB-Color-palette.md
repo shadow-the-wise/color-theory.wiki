@@ -85,9 +85,5 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; magenta
 
 ## Quaternary
 
-A mixture of two tertiary colors gives a quaternary.
-
-## Understanding Color Combinations
-
-A simple way to look at each of the 4 color sets is as a category, mixed together and inheriting the colors of the last set. The adjacent colors joined together then make the next category.
+A mixture of two adjacent tertiary colors creates a quaternary or intermediate color.
 
