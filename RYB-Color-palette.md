@@ -32,7 +32,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; blue
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; yellow
 
-RYB derives its name by abbreviating red, yellow and blue. By combining primary colors, you can create every other possible hue. Mixing two primary colors gives you a third, entirely new color (a secondary color). There are no colors you can combine, however, to get one of the primary colors.
+By combining primary colors, you can create every other possible hue. Mixing two primary colors gives you a third, entirely new color (a secondary color). There are no colors you can combine, however, to get one of the primary colors.
 
 ## Secondary Colors
 
