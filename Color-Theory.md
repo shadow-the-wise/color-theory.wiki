@@ -28,7 +28,19 @@ alt="drawing" height="100px" width="25%" align="center" />
 
 </p>
 
-The three prime colors are — red, blue, and yellow —  (hence the name RYB). By combining primary colors, you can create every other possible hue. Mixing two primary colors gives you a third, entirely new color (a secondary color). There are no colors you can combine, however, to get one of the primary colors. 
+The three prime colors are:
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/red.png"
+alt="drawing" height="100px" width="20%" align="center" />  &nbsp;&nbsp; red 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/blue.png"
+alt="drawing" height="100px" width="20%" align="center" />  &nbsp;&nbsp; blue, 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/yellow.png"
+alt="drawing" height="100px" width="20%" align="center" />  &nbsp;&nbsp; yellow
+
+(hence the name RYB). By combining primary colors, you can create every other possible hue. Mixing two primary colors gives you a third, entirely new color (a secondary color). There are no colors you can combine, however, to get one of the primary colors. 
 
 ## Secondary Colors
 
