@@ -103,6 +103,14 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; orange-p
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/golden-yellow.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; golden-yellow
 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/lemmon-lime.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; lemmon-lime
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/apple-green.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; apple-green
+
 
 
 
