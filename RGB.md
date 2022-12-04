@@ -11,15 +11,15 @@ To form a color with RGB, three light beams
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/red.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp &nbsp one red
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one red
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-mix.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp &nbsp one green
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one green
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/blue.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp &nbsp one blue
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one blue
  
 must be superimposed (for example by emission from a black screen or by reflection from a white screen). Each of the three beams is called a component of that color, and each of them can have an arbitrary intensity, from fully off to fully on, in the mixture.
 
