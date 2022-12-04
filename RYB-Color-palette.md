@@ -112,7 +112,7 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/ap
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; apple-green
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/viridian.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/veridian.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; viridian
 
 <img
