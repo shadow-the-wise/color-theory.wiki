@@ -1,4 +1,4 @@
-What’s the Difference Between Hue, Tint, Tone, and Shade?
+There are three color properties, hue, value and saturation. So what’s the Difference Between Hue, vale and saturation?
 
 ## Hue
 
@@ -30,7 +30,7 @@ It remains the same Hue only a darker version. As has been noted above, even a s
 
 ## Saturation / Chroma
 
-Color saturation is one of the three color properties, the other two being hue and value. Color saturation refers to the intensity of color in an image. As the saturation increases, the colors appear to be more pure. As the saturation decreases, the colors appear to be more washed-out or pale. A highly saturated image has vivid and bright colors, while an image with a low saturation will veer towards a scale of grey. 
+Color saturation refers to the intensity of color in an image. As the saturation increases, the colors appear to be more pure. As the saturation decreases, the colors appear to be more washed-out or pale. A highly saturated image has vivid and bright colors, while an image with a low saturation will veer towards a scale of grey. 
 
 ### Tone (mixed with grey)
 
