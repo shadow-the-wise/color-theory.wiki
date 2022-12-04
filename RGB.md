@@ -61,11 +61,6 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yellow 
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; blue
 
-
--   cyan complements red
--   magenta complements green
--   yellow complements blue
-
 When all the primary colors are mixed in equal intensities, the result is [white](https://en.wikipedia.org/wiki/White).
 
 The RGB [color model](https://en.wikipedia.org/wiki/Color_model) itself does not define what is meant by red, green, and blue colorimetrically, and so the results of mixing them are not specified as absolute, but relative to the primary colors. When the exact [chromaticities](https://en.wikipedia.org/wiki/Chromaticity) of the red, green, and blue primaries are defined, the color model then becomes an [absolute color space](https://en.wikipedia.org/wiki/Absolute_color_space), such as [sRGB](https://en.wikipedia.org/wiki/SRGB) or [Adobe RGB](https://en.wikipedia.org/wiki/Adobe_RGB_color_space); see [RGB color space](https://en.wikipedia.org/wiki/RGB_color_space) for more details.
