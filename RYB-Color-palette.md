@@ -111,8 +111,28 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; lemmon-l
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/apple-green.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; apple-green
 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/viridian.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; viridian
 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cerulean.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; cerulean
 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/indigo.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; indigo
 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/amethyst.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; amethyst
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/aubergine.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; aubergine
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/crimson.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; crimson
 
 
