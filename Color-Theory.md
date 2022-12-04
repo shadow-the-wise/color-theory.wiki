@@ -1,18 +1,3 @@
-Colors are to be understood as human perceptions—not absolute qualities—of wavelengths of light. By systematically categorizing colors, we defined four groups:
-
-* Primary 
-    - red
-    - blue
-    - yellow
-
-* Secondary (mixes of primary colors)
-
-* Tertiary (mixes of primary and secondary colors)
-
-* Quaternary ( or intermediate – mixes of adjacent tertiary colors)
-
-<br>
-
 ## Color Table
 
 <p align="center">
@@ -24,6 +9,13 @@ alt="drawing" height="500px" width="100%" align="center" />
 </p>
 
 <br>
+
+## 24 color palette
+
+RYB (an abbreviation of red–yellow–blue) is a [subtractive color](https://en.wikipedia.org/wiki/Subtractive_color) model used in art and applied design in which [red](https://en.wikipedia.org/wiki/Red), [yellow](https://en.wikipedia.org/wiki/Yellow), and [blue](https://en.wikipedia.org/wiki/Blue) pigments are considered [primary colors](https://en.wikipedia.org/wiki/Primary_color). Under traditional color theory, (which some artists see as the “correct theory” whilst others use modern color theory [cym] instead).
+
+Colors are to be understood as human perceptions—not absolute qualities—of wavelengths of light. By systematically categorizing colors, we defined four groups:
+
 
 ## RYB Primary Colors
 
