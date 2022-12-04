@@ -16,73 +16,78 @@ RYB (an abbreviation of red–yellow–blue) is a [subtractive color](https://en
 
 Colors are to be understood as human perceptions—not absolute qualities—of wavelengths of light. By systematically categorizing colors, we defined four groups:
 
-
 ## RYB Primary Colors
 
 The three prime colors are:
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/red.png"
-alt="drawing" height="24px" width="24px" align="center" />  &nbsp;&nbsp; red 
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; red
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/blue.png"
-alt="drawing" height="24px" width="24px" align="center" />  &nbsp;&nbsp; blue 
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; blue
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/yellow.png"
-alt="drawing" height="24px" width="24px" align="center" />  &nbsp;&nbsp; yellow
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; yellow
 
-RYB derives its name by abbreviating red, yellow and blue. By combining primary colors, you can create every other possible hue. Mixing two primary colors gives you a third, entirely new color (a secondary color). There are no colors you can combine, however, to get one of the primary colors. 
+RYB derives its name by abbreviating red, yellow and blue. By combining primary colors, you can create every other possible hue. Mixing two primary colors gives you a third, entirely new color (a secondary color). There are no colors you can combine, however, to get one of the primary colors.
 
 ## Secondary Colors
 
-Secondary colors are colors formed from mixing two prime colors equally. For example, 
+Secondary colors are colors formed from mixing two prime colors equally. For example,
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/orange.png"
-alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; orange - red and yellow
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/orange.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; orange
+
+-   red and yellow
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/green.png"
-alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; green - blue and yellow
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
+alt="drawing" height="25px" width="25px" align="center" /> &nbsp;&nbsp; green - blue and yellow
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/purple.png"
-alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; purple - red and blue
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/purple.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; purple
 
+-   red and blue
 
- These colors are all secondary colors. When mixing primary colors it is important to take an equal amount of both colors, creating a pure hue that you can then alter. 
+These colors are all secondary colors. When mixing primary colors it is important to take an equal amount of both colors, creating a pure hue that you can then alter.
 
 ## Tertiary Color
 
-Tertiary colors are the resulting color formed when an equal amount of a primary and a secondary color are mixed. The primary and secondary 
-color must be beside each other on the color wheel. For example, a mixture of 50-percent red and 50-percent orange would result in the 
+Tertiary colors are the resulting color formed when an equal amount of a primary and a secondary color are mixed. The primary and secondary
+color must be beside each other on the color wheel. For example, a mixture of 50-percent red and 50-percent orange would result in the
 tertiary color of vermillion.
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/vermillion.png"
-alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; vermillion
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/vermillion.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp;
+vermillion
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/amber.png"
-alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; amber
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/amber.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; amber
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/chartreuser.png"
-alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; chartreuse
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/chartreuser.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp;
+chartreuse
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/teal.png"
-alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; teal
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/teal.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; teal
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/violet.png"
-alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; violet
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/violet.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; violet
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/megenta.png"
-alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; magenta
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/megenta.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp;
+magenta
 
 ## Quaternary
 
@@ -91,3 +96,4 @@ A mixture of two tertiary colors gives a quaternary.
 ## Understanding Color Combinations
 
 A simple way to look at each of the 4 color sets is as a category, mixed together and inheriting the colors of the last set. The adjacent colors joined together then make the next category.
+
