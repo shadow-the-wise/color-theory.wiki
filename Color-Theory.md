@@ -35,10 +35,6 @@ The three prime colors are — red, blue, and yellow —  (hence the name RYB). 
 <p align="center">
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/primary.png"
-alt="drawing" height="100px" width="20%" align="center" />
-&nbsp;&nbsp;
-<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/secondary.png"
 alt="drawing" height="100px" width="20%" align="center" />
 </p>
