@@ -45,9 +45,16 @@ alt="drawing" height="100px" width="20%" align="center" />
 
 Secondary colors are colors formed from mixing two prime colors equally. For example, 
 
-* blue and yellow - green
-* red and blue - purple
-* red and yellow - orange
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/primary-by.png"
+alt="drawing" height="100px" width="25%" align="center" /> blue and yellow - green
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/primary-rb.png"
+alt="drawing" height="100px" width="25%" align="center" /> red and blue - purple
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/primary-ry.png"
+alt="drawing" height="100px" width="25%" align="center" />red and yellow - orange
 
  These colors are all secondary colors. When mixing primary colors it is important to take an equal amount of both colors, creating a pure hue that you can then alter. 
 
