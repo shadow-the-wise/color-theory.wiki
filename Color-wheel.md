@@ -35,6 +35,10 @@ Three shades, tones and tints of one base color. Provides a subtle and conservat
 
 ### Analogous
 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel-complimentary.png"
+alt="drawing" height="300px" width="40%" align="center" /> 
+
 Three colors that are side by side on the color wheel. This color combination is versatile, but can be overwhelming. To balance an analogous color scheme, choose one dominant color, and use the others as accents.
 
 ### Triadic
