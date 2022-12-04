@@ -56,18 +56,33 @@ alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; purple 
 
 ## Tertiary Color
 
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tertiary-1.png"
-alt="drawing" height="100px" width="20%"  />
-&nbsp;&nbsp;
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tertiary-2.png"
-alt="drawing" height="100px" width="20%"  />
-</br>
-
 Tertiary colors are the resulting color formed when an equal amount of a primary and a secondary color are mixed. The primary and secondary 
 color must be beside each other on the color wheel. For example, a mixture of 50-percent red and 50-percent orange would result in the 
 tertiary color of vermillion.
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/vermillion.png"
+alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; vermillion
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/amber.png"
+alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; amber
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/chartreuse.png"
+alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; chartreuse
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/teal.png"
+alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; teal
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/violet.png"
+alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; violet
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/magenta.png"
+alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; magenta
 
 ## Quaternary
 
