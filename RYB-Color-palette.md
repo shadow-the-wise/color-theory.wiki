@@ -40,7 +40,7 @@ RYB derives its name by abbreviating red, yellow and blue. By combining primary 
 Secondary colors are colors formed from mixing two prime colors equally. For example, 
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/primary-ry.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/orange.png"
 alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; orange - red and yellow
 
 <img
@@ -48,7 +48,7 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/green.pn
 alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; green - blue and yellow
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/primary-rb.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/purple.png"
 alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; purple - red and blue
 
 
