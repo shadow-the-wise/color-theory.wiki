@@ -43,7 +43,13 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/secondar
 alt="drawing" height="100px" width="20%" align="center" />
 </p>
 
-The basis of creating secondary colors is to start with the three primary colors red, yellow, and blue first. For example, you take two of the primary colors like blue and yellow then combine them to create the color green. To create purple, you blend red and blue, or to create orange, you blend red and yellow. These colors including green, purple, and orange are all secondary colors. When mixing primary colors it is important to take an equal amount of both colors, creating a pure hue that you can then alter. 
+Secondary colors are colors formed from mixing two prime colors equally. For example, 
+
+* blue and yellow - green
+* red and blue - purple
+* red and yellow - orange
+
+ These colors are all secondary colors. When mixing primary colors it is important to take an equal amount of both colors, creating a pure hue that you can then alter. 
 
 ## Tertiary Color
 
