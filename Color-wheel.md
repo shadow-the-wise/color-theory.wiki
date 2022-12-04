@@ -24,7 +24,7 @@ The HSL and HSV color spaces are simple geometric transformations of the RGB cub
 ### Complementary
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel-complementary.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel-complimentary.png"
 alt="drawing" height="300px" width="40%" align="center" /> 
 
 Two colors that are on opposite sides of the color wheel. This combination provides a high contrast and high impact color combination – together, these colors will appear brighter and more prominent.
