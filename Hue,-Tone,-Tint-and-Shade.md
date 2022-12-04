@@ -12,13 +12,11 @@ The Hue is a pure range of colors, the three primary colours (red, blue, and yel
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tint.png"
 alt="drawing" height="300px" width="100%" align="center" />
 
-A Tint is sometimes also called a Pastel. But to be  precise, Color Theory defines a True Tint as any Hue or mixture of  pure colors<a href="#pure_color" id="pure_color_ref"><sup>[1]</sup></a> with only White added.
+Color Theory defines a True Tint as any Hue or mixture of pure colors<a href="#pure_color" id="pure_color_ref"><sup>[1]</sup></a> with only White added. A Tint is sometimes also called a Pastel. 
 
-A Tint lightens the color, but it doesn't make it brighter. Even though the color may appear brighter, in actual fact it  is not. In other words, it remains exactly the same color, only a paler version. Furthermore, even a small amount of White added to a color, transforms it into a Tint.
+A Tint lightens the color, but it doesn't make it brighter. Even though the color may appear brighter. In other words, it remains exactly the same color, only a paler version. Furthermore, even a small amount of White added to a color, transforms it into a Tint.
 
-Therefore a Tint can range from slightly lighter than your original color, all the way to White with barely any of the color mixed in.
-
-In addition, a true Tint contains no Gray. To create a true Tint, simply add White to any individual color on the Color Wheel or any of those pure colors<a href="#pure_color" id="pure_color_ref"><sup>[1]</sup></a> mixed together.
+Therefore a Tint can range from slightly lighter than your original color, all the way to White with barely any of the color mixed in. In addition, a true Tint contains no Gray. To create a true Tint, simply add White to any individual color on the Color Wheel or any of those pure colors<a href="#pure_color" id="pure_color_ref"><sup>[1]</sup></a> mixed together.
 
 ### Shade (mixed with black)
 
