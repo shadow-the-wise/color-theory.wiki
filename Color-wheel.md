@@ -33,6 +33,14 @@ Two colors that are on opposite sides of the color wheel. This combination provi
 
 Three shades, tones and tints of one base color. Provides a subtle and conservative color combination. This is a versatile color combination that is easy to apply to design projects for a harmonious look.
 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tint-small.png"
+alt="drawing" height="150px" width="20%" align="center" /> 
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shade-small.png"
+alt="drawing" height="150px" width="20%" align="center" /> 
+
 ### Analogous
 
 <img
