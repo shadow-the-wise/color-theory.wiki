@@ -45,21 +45,21 @@ Every secondary color is the complement of one primary color:
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; cya complements &nbsp; &nbsp; <img
+alt="drawing" height="24px" width="24px" align="center" />  <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; &nbsp; red
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; cyan complements red
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/magenta.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; mag complements &nbsp; &nbsp; <img
+alt="drawing" height="24px" width="24px" align="center" /> <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; green
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; cyan complements green
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yel complements &nbsp; &nbsp; <img
+alt="drawing" height="24px" width="24px" align="center" /> <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; blue
+alt="drawing" height="24px" width="24px" align="center" /> yellow complements blue
 
 When all the primary colors are mixed in equal intensities, the result is [white](https://en.wikipedia.org/wiki/White).
 
