@@ -60,8 +60,9 @@ Three colors that are evenly spaced on the color wheel. This provides a high con
 
 ### Tetradic
 
-Four colors that are evenly spaced on the color wheel. Tetradic color schemes are bold and work best if you let one color be dominant, and use the others as accents. The more colors you have in your palette, the more difficult it is to balance.
-
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel-quad.png"
 alt="drawing" height="150px" width="20%" align="center" /> 
+
+
+Four colors that are evenly spaced on the color wheel. Tetradic color schemes are bold and work best if you let one color be dominant, and use the others as accents. The more colors you have in your palette, the more difficult it is to balance.
