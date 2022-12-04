@@ -40,9 +40,7 @@ Secondary colors are colors formed from mixing two prime colors equally. For exa
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/orange.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; orange
-
--   red and yellow
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; orange - red and yellow
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
@@ -50,9 +48,7 @@ alt="drawing" height="25px" width="25px" align="center" /> &nbsp;&nbsp; green - 
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/purple.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; purple
-
--   red and blue
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; purple - red and blue
 
 These colors are all secondary colors. When mixing primary colors it is important to take an equal amount of both colors, creating a pure hue that you can then alter.
 
@@ -85,9 +81,8 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/vi
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; violet
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/megenta.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp;
-magenta
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/magenta.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; magenta
 
 ## Quaternary
 
