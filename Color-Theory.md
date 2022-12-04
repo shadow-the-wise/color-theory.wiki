@@ -11,6 +11,8 @@ Colors are to be understood as human perceptions—not absolute qualities—of w
 
 * Quaternary ( or intermediate – mixes of adjacent tertiary colors)
 
+<br>
+
 ## Color Table
 
 <p align="center">
