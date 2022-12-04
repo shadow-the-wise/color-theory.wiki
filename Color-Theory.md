@@ -1,4 +1,4 @@
-Colors are to be understood as human perceptions—not absolute qualities—of wavelengths of light. By systematically categorizing colors, we defined three groups:
+Colors are to be understood as human perceptions—not absolute qualities—of wavelengths of light. By systematically categorizing colors, we defined four groups:
 
 * Primary 
     - red
@@ -7,7 +7,9 @@ Colors are to be understood as human perceptions—not absolute qualities—of w
 
 * Secondary (mixes of primary colors)
 
-* Tertiary (or intermediate – mixes of primary and secondary colors)
+* Tertiary (mixes of primary and secondary colors)
+
+* Quaternary ( or intermediate – mixes of adjacent tertiary colors)
 
 ## Color Table
 
