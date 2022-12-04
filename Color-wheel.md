@@ -35,11 +35,11 @@ Three shades, tones and tints of one base color. Provides a subtle and conservat
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tint-small.png"
-alt="drawing" height="150px" width="20%" align="center" /> 
+alt="drawing" height="50px" width="20%" align="center" /> 
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shade-small.png"
-alt="drawing" height="150px" width="20%" align="center" /> 
+alt="drawing" height="50px" width="20%" align="center" /> 
 
 ### Analogous
 
