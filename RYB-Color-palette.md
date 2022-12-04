@@ -59,7 +59,7 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/primary-
 alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; orange - red and yellow
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/primary-yb.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/green.png"
 alt="drawing" height="25px" width="25px" align="center" />  &nbsp;&nbsp; green - blue and yellow
 
 <img
