@@ -4,9 +4,11 @@
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/light.png"
 alt="drawing" height="300px" width="100%" align="center" />
 
-Light is made up of energy waves that are grouped together on a spectrum called the “electromagnetic energy spectrum”. Our eyes can only detect a small portion of this spectrum, which we call the “visible light spectrum”. At one end of the visible light spectrum are shorter electromagnetic waves that we perceive as blue; on the other end of the spectrum are longer waves that we perceive as red. Beyond these visible limits are shorter wavelengths such as ultraviolet light and x-rays, and longer wavelengths like infrared radiation and radio waves.
+Light is made up of energy waves that are grouped together on a spectrum called the “electromagnetic energy spectrum”. Our eyes can only detect a small portion of this spectrum, which we call the “visible light spectrum”. At one end of the visible light spectrum are shorter electromagnetic waves that we perceive as blue; on the other end of the spectrum are longer waves that we perceive as red. Beyond these visible limits are shorter wavelengths such as ultraviolet light and x-rays, and longer wavelengths like infrared radiation and radio waves. Red, green, and blue are the predominant colors of the visible light spectrum. These primary colors also form the basis of the additive color mode.
 
 Every color corresponds to a specific [wavelength of visible light](https://www.color-meanings.com/visible-spectrum-overview-colors-wavelength/), measured in billionths of a meter, also known as nanometers, or nm. Since light has a constant velocity of approximately 186,000 miles per second, this also means that every color has its own frequency, measured in terahertz, abbreviated THz, or trillions of times per second. Different colors involve different amounts of energy in the photons of light reflected by the color, measured in electron volts, or ev.
 
+
+### reference
 
 The hertz (symbol: Hz) is the unit of [frequency](https://en.wikipedia.org/wiki/Frequency) in the [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units) (SI), equivalent to one event (or [cycle](https://en.wikipedia.org/wiki/Cycle_per_second)) per [second](https://en.wikipedia.org/wiki/Second). 
