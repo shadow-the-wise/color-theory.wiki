@@ -14,8 +14,13 @@ So the easy way to remember the difference between additive and subtractive colo
 
 There are two methods of producing color: additive and subtractive. 
 
-* Additive    - primarily used when shades of light are used to create colors
-* Subtractive - Used when white light, such as sunlight, reflects off an object.
+* Additive    - Primarily used when shades of light are used to create colors
+* RGB         - The RGB color model in which the red, green and blue primary colors of light are added together in various ways to reproduce a broad array of colors.
+
+* Subtractive - Used when white light, such as sunlight, reflects off an object
+* CMYK        - Subtractive color model
+* CMY         - Subtractive color model in which cyan, magenta and yellow pigments or dyes are added together
+* RYB         - Subtractive color model used in art and applied design in which red, yellow and blue pigments are considered primary colors
 
 ## Additive Color (RGB)
 
