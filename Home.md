@@ -23,9 +23,3 @@ How colors work together.
 5. [Hue, Value and Saturation](https://github.com/shadow-the-wise/color-theory/wiki/Hue,-Value-and-Saturation)
 
 Exploring Hue from Tint and shade to tone and contrast.
-
-## Color Wheel
-
-Colors that look good together are called a color harmony. Artists and designers use these to create a particular look or feel. You can use a color wheel to find color harmonies by using the rules of color combinations. Color combinations determine the relative positions of different colors in order to find colors that create a pleasing effect.
-
-There are two types of color wheel. The RYB or red, yellow, blue color wheel is typically used by artists, as it helps with combining paint colors. Then there is the RGB, or red, green and blue color wheel, which is designed for online use, as it refers to mixing light – like on a computer or TV screen. 
