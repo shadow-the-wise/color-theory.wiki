@@ -2,6 +2,14 @@ Ever wondered how designers and artists find the perfect color combination?
 
 They use color theory. Color theory is a practical combination of art and science that’s used to determine what colors look good together. The  [color wheel](https://en.wikipedia.org/wiki/Color_wheel) and its [geometry](https://en.wikipedia.org/wiki/Geometry) separates colors into [primary color](https://en.wikipedia.org/wiki/Primary_color), [secondary color](https://en.wikipedia.org/wiki/Secondary_color), [tertiary color](https://en.wikipedia.org/wiki/Tertiary_color) and [quaternary color](https://en.wikipedia.org/wiki/Tertiary_color).
 
+## INDEX
+
+1. [Addative](https://github.com/shadow-the-wise/color-theory/wiki/Additive---RGB)
+
+This page is a brief look at the different color models.
+
+2. 
+
 ## Color Wheel
 
 Colors that look good together are called a color harmony. Artists and designers use these to create a particular look or feel. You can use a color wheel to find color harmonies by using the rules of color combinations. Color combinations determine the relative positions of different colors in order to find colors that create a pleasing effect.
