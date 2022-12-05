@@ -20,7 +20,9 @@ This page takes a look at another color model, RGB (red, green and blue).
 
 How colors work together.
 
-5.
+5. [Hue, Value and Saturation](https://github.com/shadow-the-wise/color-theory/wiki/Hue,-Value-and-Saturation)
+
+Exploring Hue from Tint and shade to tone and contrast.
 
 ## Color Wheel
 
