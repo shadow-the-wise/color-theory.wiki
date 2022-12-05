@@ -19,7 +19,13 @@ RGB is a device-dependent color model: different devices detect or reproduce a g
 
 ## Additive colors
 
-Additive color mixing: projecting primary color lights on a white surface shows secondary colors where two overlap; the combination of all three primaries in equal intensities makes white. 
+Additive color mixing: projecting primary color lights on a white surface shows secondary colors where two overlap
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/RGB.png"
+alt="drawing" height="300px" width="25%" align="center" /> &nbsp; &nbsp; 
+
+The combination of all three primaries in equal intensities makes white. 
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/white.png"
@@ -30,10 +36,6 @@ To form a color with RGB, three light beams must be superimposed (for example by
 
 
 The RGB color model is additive in the sense that the three light beams are added together, and their light spectra add, wavelength for wavelength, to make the final color spectrum. 
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/RGB.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; 
 
 
 This is essentially opposite to the subtractive color model, particularly the CMY color model, that applies to paints, inks, dyes, and other substances whose color depends on reflecting the light under which we see them. Because of these properties, the three colors create white, this is in stark contrast to physical colors, such as dyes which create black when mixed.
