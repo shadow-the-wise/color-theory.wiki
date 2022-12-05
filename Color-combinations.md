@@ -5,7 +5,6 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wh
 alt="drawing" height="150px" width="20%" align="center" /> 
 
 Two colors that are on opposite sides of the color wheel. This combination provides a high contrast and high impact color combination – together, these colors will appear brighter and more prominent.
-
 <br>
 
 ## Monochromatic
