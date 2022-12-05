@@ -44,7 +44,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; red (pri
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/orange.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; orange - red and yellow
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; orange (secondary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
@@ -52,7 +52,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; yellow (
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
-alt="drawing" height="25px" width="25px" align="center" /> &nbsp;&nbsp; green - yellow and blue
+alt="drawing" height="25px" width="25px" align="center" /> &nbsp;&nbsp; green (secondary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
@@ -60,7 +60,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; blue (pr
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/purple.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; purple - blue and red
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; purple (secondary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
