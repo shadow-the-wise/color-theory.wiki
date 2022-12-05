@@ -8,7 +8,9 @@ They use color theory. Color theory is a practical combination of art and scienc
 
 This page is a brief look at the different color models.
 
-2. 
+2. [Addative RGB](https://github.com/shadow-the-wise/color-theory/wiki/Additive---RGB)
+
+This page takes a look at a particular color model, RGB (red, green and blue).
 
 ## Color Wheel
 
