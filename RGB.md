@@ -30,8 +30,7 @@ This is a spectrum of color scale from white to black:
     black - Red=0,   Green=0,   and Blue=0
     White - Red=255, Grenn=255, and Blue=255
 
-The first block represent the red level; the second the green level; and the last digits represent the blue level. 
-TODO: how is the color selected for on each side of the slider?
+The first block represent the red level, the second the green level and the last digits represent the blue level. 
 
 In order to actually display the colors for all possible values, the computer display system must have 24 bits to describe the color in each [pixel](https://www.techtarget.com/whatis/definition/pixel). In display systems or modes that have fewer bits for displaying colors, an approximation of the specified color will be displayed.
 
