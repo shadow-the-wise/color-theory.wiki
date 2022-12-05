@@ -124,7 +124,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; magenta
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; red
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; red (primary)
 
 
 
