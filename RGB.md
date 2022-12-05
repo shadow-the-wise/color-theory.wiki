@@ -54,21 +54,8 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; magenta
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yellow 
 
+
 A secondary color is formed by the sum of two primary colors of equal intensity:
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; cyan is green+blue
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/magenta.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; magenta is blue+red
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yellow is red+green
-
-
 Every secondary color is the complement of one primary color:
 
 <img
