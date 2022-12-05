@@ -17,9 +17,9 @@ RGB refers to a system for representing the colors to be used on a computer disp
 * [binary numbers](https://en.wikipedia.org/wiki/Binary_number) from 00000000 to 11111111, or 
 * [hexadecimal](https://www.techtarget.com/whatis/definition/hexadecimal) 00 to FF. 
 
-The total number of available colors is 256 x 256 x 256, or 16,777,216 possible colors. 
+The total number of available colors is 256 x 256 x 256, or 16,777,216 possible colors. The format of the RGB nomenclature is RGB(255,255,255) 
 
-The first and second digits represent the red level; the third and fourth digits represent the green level; the fifth and sixth digits represent the blue level. In order to actually display the colors for all possible values, the computer display system must have 24 bits to describe the color in each [pixel](https://www.techtarget.com/whatis/definition/pixel). In display systems or modes that have fewer bits for displaying colors, an approximation of the specified color will be displayed.
+The first block represent the red level; the second the green level; and the last digits represent the blue level. In order to actually display the colors for all possible values, the computer display system must have 24 bits to describe the color in each [pixel](https://www.techtarget.com/whatis/definition/pixel). In display systems or modes that have fewer bits for displaying colors, an approximation of the specified color will be displayed.
 
 In creating Web pages, the number of RGB values that are recommended for use is considerably reduced - first, by the fact that many displays can handle only 256 colors and, secondly, because PC and Mac Web browsers handle 40 of these 256 colors slightly differently. In order to ensure that your colors will be consistent on both browsers, a palette of the 216 colors common to both PC and Web browsers is recommended. Any color outside of these will be dithering (approximated).
 
