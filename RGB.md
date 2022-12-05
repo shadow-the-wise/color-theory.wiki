@@ -44,11 +44,13 @@ When one of the components has the strongest intensity, the color is a hue near 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; cyan
+
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/magenta.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; magenta
+
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yellow 
 
 A secondary color is formed by the sum of two primary colors of equal intensity:
