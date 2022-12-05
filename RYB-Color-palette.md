@@ -32,9 +32,8 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; yellow
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; blue
 
-By combining primary colors, you can create every other possible hue. Mixing two primary colors gives you a third, entirely new color (a secondary color). There are no colors you can combine, however, to get one of the primary colors. When mixing primary colors it is important to take an equal amount of both colors, creating a pure hue that you can then alter. 
-
-Secondary colors are colors formed from mixing two prime colors equally. Tertiary colors are the resulting color formed when an equal amount of a primary and a secondary color are mixed. The primary and secondary color must be beside each other on the color wheel. For example, a mixture of 50-percent red and 50-percent orange would result in the tertiary color of vermillion. A mixture of two adjacent tertiary colors creates a quaternary or intermediate color.
+There are no colors you can combine to make one of the primary colors. Primary colors are the source of the rest of the color palette.
+By combining primary colors, you can create every other possible hue. Mixing two primary colors gives you a third, entirely new color (a secondary color).  When mixing primary colors it is important to mix an equal amount of both colors, creating a pure hue that you can then alter. Tertiary colors are the resulting color formed when an equal amount of a (primary) and a (secondary) color are mixed. The primary and secondary color must be beside each other on the color wheel. For example, a mixture of 50-percent red and 50-percent orange would result in the tertiary color of vermillion. Lastly, a mixture of two adjacent tertiary colors creates a quaternary or intermediate color.
 
 
 
