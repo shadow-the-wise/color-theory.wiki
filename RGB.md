@@ -33,7 +33,25 @@ The RGB color model is additive in the sense that the three light beams are adde
 
 Zero intensity for each component gives the darkest color (no light, considered the black), and full intensity of each gives a white; the quality of this white depends on the nature of the primary light sources, but if they are properly balanced, the result is a neutral white matching the system's white point. When the intensities for all the components are the same, the result is a shade of gray, darker or lighter depending on the intensity. When the intensities are different, the result is a colorized hue, more or less saturated depending on the difference of the strongest and weakest of the intensities of the [primary color](https://en.wikipedia.org/wiki/Primary_color)s employed.
 
-When one of the components has the strongest intensity, the color is a hue near this primary color (red-ish, green-ish, or blue-ish), and when two components have the same strongest intensity, then the color is a hue of a secondary color (a shade of cyan, magenta or yellow). A secondary color is formed by the sum of two primary colors of equal intensity:
+When one of the components has the strongest intensity, the color is a hue near this primary color 
+
+* red-ish
+* green-ish
+* blue-ish
+
+ and when two components have the same strongest intensity, then the color is a hue of a secondary color. a shade of 
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; cyan
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; magenta
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yellow 
+
+A secondary color is formed by the sum of two primary colors of equal intensity:
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
