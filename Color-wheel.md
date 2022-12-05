@@ -3,6 +3,18 @@
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel.png"
 alt="drawing" height="400px" width="50%" align="center" />
 
+#### Primary
+
+* Red
+* Yellow
+* Blue
+
+#### Secondary
+
+* Green
+* Orange
+* 
+
 
 ## Trichromatic model
 
