@@ -52,7 +52,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; yellow (
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
-alt="drawing" height="25px" width="25px" align="center" /> &nbsp;&nbsp; green - blue and yellow
+alt="drawing" height="25px" width="25px" align="center" /> &nbsp;&nbsp; green - yellow and blue
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
@@ -60,7 +60,11 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; blue (pr
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/purple.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; purple - red and blue
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; purple - blue and red
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; purple - blue and red
 
 These colors are all secondary colors. When mixing primary colors it is important to take an equal amount of both colors, creating a pure hue that you can then alter.
 
