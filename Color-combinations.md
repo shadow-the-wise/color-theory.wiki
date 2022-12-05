@@ -1,10 +1,4 @@
-## Trichromatic model
-
-Most color wheels are based on three primary colors. The Trichromatic model of color deriving its name from (having or using three colors). There are also three secondary colors, and six intermediates formed by mixing a primary with a secondary, known as tertiary colors. The mixing of adjacent tertiary colors form an additional set of intermediates comprising 24 named colors.
-
-## Color combinations
-
-### Complementary
+## Complementary
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel-complimentary.png"
@@ -30,7 +24,7 @@ alt="drawing" height="50px" width="20%" align="center" />  &nbsp; Shade is achie
 
 * Tone is achieved by adding grey
 
-### Analogous
+## Analogous
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel-analogous.png"
@@ -38,7 +32,7 @@ alt="drawing" height="150px" width="20%" align="center" />
 
 Three colors that are side by side on the color wheel. This color combination is versatile, but can be overwhelming. To balance an analogous color scheme, choose one dominant color, and use the others as accents.
 
-### Triadic
+## Triadic
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel-tri.png"
@@ -46,7 +40,7 @@ alt="drawing" height="150px" width="20%" align="center" />
 
 Three colors that are evenly spaced on the color wheel. This provides a high contrast color scheme, but less so than the complementary color combination — making it more versatile. This combination creates bold, vibrant color palettes.
 
-### Tetradic
+## Tetradic
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel-quad.png"
