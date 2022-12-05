@@ -27,7 +27,10 @@ The RGB color model is additive in the sense that the three light beams are adde
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/RGB.png"
 alt="drawing" height="300px" width="40%" align="center" /> &nbsp; &nbsp; 
 
-This is essentially opposite to the subtractive color model, particularly the CMY color model, that applies to paints, inks, dyes, and other substances whose color depends on reflecting the light under which we see them. Because of these properties, the three colors create white, this is in stark contrast to physical colors, such as dyes which create black when mixed.
+This is essentially opposite to the subtractive color model, particularly the CMY color model, that applies to paints, inks, dyes, and other substances whose color depends on reflecting the light under which we see them.
+
+
+ Because of these properties, the three colors create white, this is in stark contrast to physical colors, such as dyes which create black when mixed.
 
 Zero intensity for each component gives the darkest color (no light, considered the black), and full intensity of each gives a white; the quality of this white depends on the nature of the primary light sources, but if they are properly balanced, the result is a neutral white matching the system's white point. When the intensities for all the components are the same, the result is a shade of gray, darker or lighter depending on the intensity. When the intensities are different, the result is a colorized hue, more or less saturated depending on the difference of the strongest and weakest of the intensities of the [primary color](https://en.wikipedia.org/wiki/Primary_color)s employed.
 
