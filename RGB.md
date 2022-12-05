@@ -73,19 +73,19 @@ Every secondary color is the complement of one primary color:
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; complements <img
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; complements &nbsp; &nbsp;<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yellow complements blue
+alt="drawing" height="24px" width="24px" align="center" /> 
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/magenta.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; complements <img
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; complements &nbsp; &nbsp;<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; magenta complements green
+alt="drawing" height="24px" width="24px" align="center" /> 
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; complements <img
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; complements &nbsp; &nbsp;<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
 alt="drawing" height="24px" width="24px" align="center" />
 
