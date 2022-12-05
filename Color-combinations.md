@@ -24,6 +24,8 @@ alt="drawing" height="50px" width="20%" align="center" />  &nbsp; Shade is achie
 
 * Tone is achieved by adding grey
 
+<br>
+
 ## Analogous
 
 <img
@@ -39,6 +41,8 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wh
 alt="drawing" height="150px" width="20%" align="center" /> 
 
 Three colors that are evenly spaced on the color wheel. This provides a high contrast color scheme, but less so than the complementary color combination — making it more versatile. This combination creates bold, vibrant color palettes.
+
+<br>
 
 ## Tetradic
 
