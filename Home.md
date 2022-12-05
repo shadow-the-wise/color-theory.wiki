@@ -4,7 +4,7 @@ They use color theory. Color theory is a practical combination of art and scienc
 
 ## INDEX
 
-1. [Addative](https://github.com/shadow-the-wise/color-theory/wiki/Additive---RGB)
+1. [Addative and Subtractive](https://github.com/shadow-the-wise/color-theory/wiki/Additive---RGB)
 
 This page is a brief look at the different color models.
 
