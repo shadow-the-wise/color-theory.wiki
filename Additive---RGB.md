@@ -16,6 +16,8 @@ RGB refers to a system for representing the colors to be used on a computer disp
 
     Binary Numbers:
     from 00000000 to 11111111
+
+The hex color system converts each value to a [hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal) (base 16) representation
     
     Hexadecimal:
     00 to FF
