@@ -41,7 +41,7 @@ Secondary colors are colors formed from mixing two prime colors equally. For exa
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; -- red (primary)
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; - red (primary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/orange.png"
@@ -49,7 +49,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; orange (
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; -- yellow (primary)
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; - yellow (primary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
@@ -57,7 +57,7 @@ alt="drawing" height="25px" width="25px" align="center" /> &nbsp;&nbsp; green (s
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; -- blue (primary)
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; - blue (primary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/purple.png"
@@ -65,7 +65,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; purple (
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; -- red (primary)
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; - red (primary)
 
 These colors are all secondary colors. When mixing primary colors it is important to take an equal amount of both colors, creating a pure hue that you can then alter.
 
@@ -77,7 +77,7 @@ tertiary color of vermillion.
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; -- red (primary)
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; - red (primary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/vermillion.png"
@@ -85,7 +85,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; vermilli
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/orange.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; - orange (secondary)
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; -- orange (secondary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/amber.png"
@@ -93,7 +93,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; amber
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/amber.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; -- yellow (primary)
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; - yellow (primary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/chartreuse.png"
@@ -101,7 +101,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; chartreu
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; - green (secondary)
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; -- green (secondary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/teal.png"
@@ -109,7 +109,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; teal
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; -- blue (primary)
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; - blue (primary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/violet.png"
@@ -117,7 +117,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; violet
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/purple.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; - purple (secondary)
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; -- purple (secondary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/magenta.png"
@@ -125,7 +125,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; magenta
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; -- red (primary)
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; - red (primary)
 
 
 
