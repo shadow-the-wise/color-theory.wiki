@@ -25,12 +25,13 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/re
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; red
 
 <img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; yellow
+
+<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; blue
 
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; yellow
 
 By combining primary colors, you can create every other possible hue. Mixing two primary colors gives you a third, entirely new color (a secondary color). There are no colors you can combine, however, to get one of the primary colors.
 
