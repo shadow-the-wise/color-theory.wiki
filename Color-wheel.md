@@ -24,6 +24,8 @@ Monochromatic colors are all the colors ([tones, tints, and shades](https://en.w
 
 Monochromatic color schemes are derived from a single base hue and extended using its shades, tones and tints. 
 
+<br>
+
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tint-small.png"
 alt="drawing" height="50px" width="20%" align="center" />  &nbsp; Tint is achieved by adding white
