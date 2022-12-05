@@ -36,9 +36,17 @@ Zero intensity for each component gives the darkest color (no light, considered 
 
 When one of the components has the strongest intensity, the color is a hue near this primary color 
 
-* red-ish
-* green-ish
-* blue-ish
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; red-ish
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; green-ish
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; blue-ish
 
  and when two components have the same strongest intensity, then the color is a hue of a secondary color. a shade of 
 
