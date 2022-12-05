@@ -8,6 +8,17 @@ Light is made up of energy waves that are grouped together on a spectrum called 
 
 Every color corresponds to a specific [wavelength of visible light](https://www.color-meanings.com/visible-spectrum-overview-colors-wavelength/), measured in billionths of a meter, also known as nanometers, or nm. Since light has a constant velocity of approximately 186,000 miles per second, this also means that every color has its own frequency, measured in terahertz, abbreviated THz, or trillions of times per second. Different colors involve different amounts of energy in the photons of light reflected by the color, measured in electron volts, or ev.
 
+## Additive vs. Subtractive Color
+
+There are two methods of producing color: additive and subtractive. The additive color mode is primarily used when shades of light are used to create colors, while the subtractive mode is used when white light, such as sunlight, reflects off an object. Confused yet? Let’s jump in.
+
+## Additive Color (RGB)
+
+Also known as RGB color, additive colors are created by mixing different amounts of light colors, primarily red, green, and blue (the primary colors of the visible light spectrum). Mixing different amounts of red, green, and blue produces three secondary colors: yellow, cyan, and magenta – the primary colors of the subtractive color mode.
+
+### rgb additive color combinations
+
+Additive colors begin as black and become white as more red, blue, or green light is added. TVs, computer monitors, and other electronics use additive color – every pixel starts as black, and take on colors that are expressed as percentage values of red, green, and blue (hence “RGB”). So when you create a design on your computer, you’re using the additive RGB color mode.
 
 ### reference
 
