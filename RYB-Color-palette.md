@@ -91,16 +91,40 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/am
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; amber
 
 <img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/amber.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; yellow (primary)
+
+<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/chartreuse.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; chartreuse
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; green (secondary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/teal.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; teal
 
 <img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; blue (primary)
+
+<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/violet.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; violet
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/purple.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; purple (secondary)
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/magenta.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; magenta 
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; red
 
 
 
