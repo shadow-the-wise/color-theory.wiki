@@ -34,6 +34,8 @@ alt="drawing" height="150px" width="20%" align="center" />
 
 Three colors that are side by side on the color wheel. This color combination is versatile, but can be overwhelming. To balance an analogous color scheme, choose one dominant color, and use the others as accents.
 
+<br>
+
 ## Triadic
 
 <img
