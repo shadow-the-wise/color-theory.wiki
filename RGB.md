@@ -48,7 +48,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; green-i
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; blue-ish
 
- and when two components have the same strongest intensity, then the color is a hue of a secondary color. a shade of 
+ and when two components have the same strongest intensity, then the color is a hue of a secondary color. A secondary color is formed by the sum of two primary colors of equal intensity:
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan.png"
@@ -63,8 +63,7 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/ye
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yellow 
 
 
-A secondary color is formed by the sum of two primary colors of equal intensity:
-Every secondary color is the complement of one primary color:
+Every secondary color is the complement of one primary color on the color wheel:
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
