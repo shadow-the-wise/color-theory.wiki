@@ -1,5 +1,7 @@
 The CMY color model is a [subtractive](https://en.wikipedia.org/wiki/Subtractive_color) [color model](https://en.wikipedia.org/wiki/Color_model) in which [cyan](https://en.wikipedia.org/wiki/Cyan), [magenta](https://en.wikipedia.org/wiki/Magenta) and [yellow](https://en.wikipedia.org/wiki/Yellow) [pigments](https://en.wikipedia.org/wiki/Pigment) or [dyes](https://en.wikipedia.org/wiki/Dye) are added together in various ways to reproduce a broad array of [colors](https://en.wikipedia.org/wiki/Color). The name of the model comes from the initials of the three [subtractive primary colors](https://en.wikipedia.org/wiki/Subtractive_primary_colors): cyan, magenta, and yellow.
 
+## Primary Color
+
 The CMY [color model](https://en.wikipedia.org/wiki/Color_model) itself does not define what is meant by cyan, magenta and yellow colorimetrically, and so the results of mixing them are not specified as absolute, but relative to the primary colors. When the exact [chromaticities](https://en.wikipedia.org/wiki/Chromaticity) of the cyan, magenta, and yellow primaries are defined, the color model then becomes an [absolute color space](https://en.wikipedia.org/wiki/Absolute_color_space).
 
 Red, orange, yellow, chartreuse, green, spring, cyan, azure, blue, violet, magenta, and rose
