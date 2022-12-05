@@ -6,6 +6,8 @@ alt="drawing" height="150px" width="20%" align="center" />
 
 Two colors that are on opposite sides of the color wheel. This combination provides a high contrast and high impact color combination – together, these colors will appear brighter and more prominent.
 
+<br>
+
 ## Monochromatic
 
 Monochromatic colors are all the colors ([tones, tints, and shades](https://en.wikipedia.org/wiki/Tint,_shade_and_tone)) of a single [hue](https://en.wikipedia.org/wiki/Hue).
