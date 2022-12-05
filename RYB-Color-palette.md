@@ -123,6 +123,10 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/ma
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; magenta 
 
 <img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/crimson.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; crimson 
+
+<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; red (primary)
 
@@ -133,51 +137,115 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; red (pri
 A mixture of two adjacent tertiary colors creates a quaternary or intermediate color.
 
 <img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; red (primary)
+
+<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/scarlet.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; scarlet
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/vermillion.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; vermillion (tertiary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/persimmon.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; persimmon
 
 <img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/orange.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; orange (secondary)
+
+<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/orange-peel.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; orange-peel
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/amber.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; amber (tertiary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/golden-yellow.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; golden-yellow
 
 <img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/amber.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; yellow (primary)
+
+<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/lemmon-lime.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; lemmon-lime
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/chartreuse.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; chartreuse (tertiary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/apple-green.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; apple-green
 
 <img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; green (secondary)
+
+<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/veridian.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; viridian
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/teal.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; teal (tertiary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cerulean.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; cerulean
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/indigo.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; indigo
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; blue (primary)
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; indigo 
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/violet.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; violet (tertiary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/amethyst.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; amethyst
 
 <img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/purple.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; purple (secondary)
+
+<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/aubergine.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; aubergine
 
 <img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/magenta.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; magenta (tertiary)
+
+<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/crimson.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; crimson
+
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; red (primary)
+
+
+
+
+
+
+
+
+
+
+
 
 
