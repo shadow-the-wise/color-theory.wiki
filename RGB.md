@@ -12,8 +12,11 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; green
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; blue
 
+RGB (red, green, and blue) refers to a system for representing the colors to be used on a computer display. Red, green, and blue can be combined in various proportions to obtain any color in the visible spectrum. Levels of R, G, and B can each range from 0 to 100 percent of full intensity. Each level is represented by the range of decimal numbers from 0 to 255 (256 levels for each color), equivalent to the range of binary numbers from 00000000 to 11111111, or [hexadecimal](https://www.techtarget.com/whatis/definition/hexadecimal) 00 to FF. The total number of available colors is 256 x 256 x 256, or 16,777,216 possible colors.
 
 The main purpose of the RGB color model is for the sensing, representation, and display of images in electronic systems, such as televisions and computers, though it has also been used in conventional [photography](https://en.wikipedia.org/wiki/Photography). 
+
+### devise dependent
 
 RGB is a device-dependent color model: different devices detect or reproduce a given RGB value differently, since the color elements (such as [phosphors](https://en.wikipedia.org/wiki/Phosphor) or [dyes](https://en.wikipedia.org/wiki/Dye)) and their response to the individual red, green, and blue levels vary from manufacturer to manufacturer, or even in the same device over time. Thus an RGB value does not define the same color across devices without some kind of [color management](https://en.wikipedia.org/wiki/Color_management). Color management helps to achieve the same appearance on all of these devices, provided the devices are capable of delivering the needed color intensities.
 
