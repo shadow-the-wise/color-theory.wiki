@@ -14,8 +14,8 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; blue
 
 RGB refers to a system for representing the colors to be used on a computer display. Red, green, and blue can be combined in various proportions to obtain any color in the visible spectrum. Levels of R, G, and B can each range from 0 to 100 percent of full intensity. Each level is represented by the range of decimal numbers from 0 to 255 (256 levels for each color), equivalent to the range of:
 
-    [binary numbers](https://en.wikipedia.org/wiki/Binary_number) from 00000000 to 11111111 
-    [hexadecimal](https://www.techtarget.com/whatis/definition/hexadecimal) 00 to FF
+    binary numbers from 00000000 to 11111111 
+    hexadecimal 00 to FF
 
 The total number of available colors is 
 
