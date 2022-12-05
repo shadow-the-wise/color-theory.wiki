@@ -13,7 +13,7 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/bl
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; blue
 
 
-The main purpose of the RGB color model is for the sensing, representation, and display of images in electronic systems, such as televisions and computers, though it has also been used in conventional [photography](https://en.wikipedia.org/wiki/Photography). Before the [electronic age](https://en.wikipedia.org/wiki/Electronic_age), the RGB color model already had a solid theory behind it, based in [human perception of colors](https://en.wikipedia.org/wiki/Trichromacy).
+The main purpose of the RGB color model is for the sensing, representation, and display of images in electronic systems, such as televisions and computers, though it has also been used in conventional [photography](https://en.wikipedia.org/wiki/Photography). 
 
 RGB is a device-dependent color model: different devices detect or reproduce a given RGB value differently, since the color elements (such as [phosphors](https://en.wikipedia.org/wiki/Phosphor) or [dyes](https://en.wikipedia.org/wiki/Dye)) and their response to the individual red, green, and blue levels vary from manufacturer to manufacturer, or even in the same device over time. Thus an RGB value does not define the same color across devices without some kind of [color management](https://en.wikipedia.org/wiki/Color_management)
 
