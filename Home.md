@@ -12,6 +12,8 @@ This page is a brief look at the different color models.
 
 This page takes a look at a particular color model, RGB (red, green and blue).
 
+3. [Color Combinations]()
+
 ## Color Wheel
 
 Colors that look good together are called a color harmony. Artists and designers use these to create a particular look or feel. You can use a color wheel to find color harmonies by using the rules of color combinations. Color combinations determine the relative positions of different colors in order to find colors that create a pleasing effect.
