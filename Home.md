@@ -12,7 +12,9 @@ This page is a brief look at the different color models.
 
 This page takes a look at a particular color model, RGB (red, green and blue).
 
-3. [Color Combinations](https://github.com/shadow-the-wise/color-theory/wiki/Color-combinations)
+3. [Subtractive](https://github.com/shadow-the-wise/color-theory/wiki/Subtractive---RYB)
+
+4. [Color Combinations](https://github.com/shadow-the-wise/color-theory/wiki/Color-combinations)
 
 This page delves into how colors work together.
 
