@@ -61,7 +61,7 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; green-i
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; blue-ish
 
-## Secondary
+## Secondary color
 
 A secondary color is formed by the sum of two primary colors of equal intensity:
 
