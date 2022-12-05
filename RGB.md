@@ -1,5 +1,18 @@
 The RGB color model is an [additive](https://en.wikipedia.org/wiki/Additive_color) [color model](https://en.wikipedia.org/wiki/Color_model) in which the [red](https://en.wikipedia.org/wiki/Red), [green](https://en.wikipedia.org/wiki/Green) and [blue](https://en.wikipedia.org/wiki/Blue) [primary colors](https://en.wikipedia.org/wiki/Primary_color) of light are added together in various ways to reproduce a broad array of [colors](https://en.wikipedia.org/wiki/Color). The name of the model comes from the initials of the three [additive primary colors](https://en.wikipedia.org/wiki/Additive_primary_colors), red, green, and blue.
 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one red
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one green
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one blue
+
+
 The main purpose of the RGB color model is for the sensing, representation, and display of images in electronic systems, such as televisions and computers, though it has also been used in conventional [photography](https://en.wikipedia.org/wiki/Photography). Before the [electronic age](https://en.wikipedia.org/wiki/Electronic_age), the RGB color model already had a solid theory behind it, based in [human perception of colors](https://en.wikipedia.org/wiki/Trichromacy).
 
 RGB is a device-dependent color model: different devices detect or reproduce a given RGB value differently, since the color elements (such as [phosphors](https://en.wikipedia.org/wiki/Phosphor) or [dyes](https://en.wikipedia.org/wiki/Dye)) and their response to the individual red, green, and blue levels vary from manufacturer to manufacturer, or even in the same device over time. Thus an RGB value does not define the same color across devices without some kind of [color management](https://en.wikipedia.org/wiki/Color_management)
@@ -14,18 +27,6 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; white
 
 
 To form a color with RGB, three light beams must be superimposed (for example by emission from a black screen or by reflection from a white screen). Each of the three beams is called a component of that color, and each of them can have an arbitrary intensity, from fully off to fully on, in the mixture.
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one red
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one green
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one blue
 
 
 The RGB color model is additive in the sense that the three light beams are added together, and their light spectra add, wavelength for wavelength, to make the final color spectrum. This is essentially opposite to the subtractive color model, particularly the CMY color model, that applies to paints, inks, dyes, and other substances whose color depends on reflecting the light under which we see them. Because of these properties, the three colors create white, this is in stark contrast to physical colors, such as dyes which create black when mixed.
