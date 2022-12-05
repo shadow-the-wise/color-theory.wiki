@@ -75,25 +75,6 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; magenta
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yellow - (green and red)
 
-Every secondary color is the complement of one primary color on the color wheel:
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; complements &nbsp; &nbsp;<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
-alt="drawing" height="24px" width="24px" align="center" />
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/magenta.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; complements &nbsp; &nbsp;<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
-alt="drawing" height="24px" width="24px" align="center" /> 
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; complements &nbsp; &nbsp;<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
-alt="drawing" height="24px" width="24px" align="center" /> 
 
 The RGB [color model](https://en.wikipedia.org/wiki/Color_model) itself does not define what is meant by red, green, and blue colorimetrically, and so the results of mixing them are not specified as absolute, but relative to the primary colors. When the exact [chromaticities](https://en.wikipedia.org/wiki/Chromaticity) of the red, green, and blue primaries are defined, the color model then becomes an [absolute color space](https://en.wikipedia.org/wiki/Absolute_color_space), such as [sRGB](https://en.wikipedia.org/wiki/SRGB) or [Adobe RGB](https://en.wikipedia.org/wiki/Adobe_RGB_color_space); see [RGB color space](https://en.wikipedia.org/wiki/RGB_color_space) for more details.
 
