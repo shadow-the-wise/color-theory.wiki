@@ -12,7 +12,6 @@ Two colors that are on opposite sides of the color wheel. This combination provi
 Monochromatic colors are all the colors ([tones, tints, and shades](https://en.wikipedia.org/wiki/Tint,_shade_and_tone)) of a single [hue](https://en.wikipedia.org/wiki/Hue).
 
 Monochromatic color schemes are derived from a single base hue and extended using its shades, tones and tints. 
-
 <br>
 
 <img
@@ -34,7 +33,6 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wh
 alt="drawing" height="150px" width="20%" align="center" /> 
 
 Three colors that are side by side on the color wheel. This color combination is versatile, but can be overwhelming. To balance an analogous color scheme, choose one dominant color, and use the others as accents.
-
 <br>
 
 ## Triadic
@@ -44,7 +42,6 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wh
 alt="drawing" height="150px" width="20%" align="center" /> 
 
 Three colors that are evenly spaced on the color wheel. This provides a high contrast color scheme, but less so than the complementary color combination — making it more versatile. This combination creates bold, vibrant color palettes.
-
 <br>
 
 ## Tetradic
