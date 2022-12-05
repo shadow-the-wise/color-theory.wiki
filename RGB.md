@@ -24,7 +24,7 @@ To form a color with RGB, three light beams must be superimposed (for example by
 The RGB color model is additive in the sense that the three light beams are added together, and their light spectra add, wavelength for wavelength, to make the final color spectrum. 
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/RGB.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/RGB.png"
 alt="drawing" height="300px" width="40%" align="center" /> &nbsp; &nbsp; 
 
 This is essentially opposite to the subtractive color model, particularly the CMY color model, that applies to paints, inks, dyes, and other substances whose color depends on reflecting the light under which we see them.
