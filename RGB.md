@@ -17,8 +17,9 @@ RGB refers to a system for representing the colors to be used on a computer disp
     binary numbers from 00000000 to 11111111 
     hexadecimal 00 to FF
 
-    black - Red=0,   Green=0,   and Blue=0
-    White - Red=255, Grenn=255, and Blue=255
+    RGB
+    black - (Red=0,   Green=0,   and Blue=0)
+    White - (Red=255, Grenn=255, and Blue=255)
 
 The total number of available colors is 
 
