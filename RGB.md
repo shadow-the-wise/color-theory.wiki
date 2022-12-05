@@ -17,7 +17,11 @@ RGB refers to a system for representing the colors to be used on a computer disp
 * [binary numbers](https://en.wikipedia.org/wiki/Binary_number) from 00000000 to 11111111, or 
 * [hexadecimal](https://www.techtarget.com/whatis/definition/hexadecimal) 00 to FF. 
 
-The total number of available colors is 256 x 256 x 256, or 16,777,216 possible colors. The format of the RGB nomenclature is RGB(255,255,255) 
+The total number of available colors is 
+
+    256 x 256 x 256 =  16,777,216 possible colors
+
+The format of the RGB nomenclature is RGB(255,255,255).
 
 The first block represent the red level; the second the green level; and the last digits represent the blue level. In order to actually display the colors for all possible values, the computer display system must have 24 bits to describe the color in each [pixel](https://www.techtarget.com/whatis/definition/pixel). In display systems or modes that have fewer bits for displaying colors, an approximation of the specified color will be displayed.
 
