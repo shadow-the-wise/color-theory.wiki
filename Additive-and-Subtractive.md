@@ -8,16 +8,15 @@ Light is made up of energy waves that are grouped together on a spectrum called 
 
 Every color corresponds to a specific [wavelength of visible light](https://www.color-meanings.com/visible-spectrum-overview-colors-wavelength/), measured in billionths of a meter, also known as nanometers, or nm. Since light has a constant velocity of approximately 186,000 miles per second, this also means that every color has its own frequency, measured in terahertz, abbreviated THz, or trillions of times per second. Different colors involve different amounts of energy in the photons of light reflected by the color, measured in electron volts, or ev.
 
-So the easy way to remember the difference between additive and subtractive color mixing is that additive color mixing is what happens when we mix lights of different colors whereas subtractive color mixing occurs when we mix paints or other colored material.
-
 ## Additive vs. Subtractive Color
 
-There are two methods of producing color: additive and subtractive. 
 
-* Additive    - Primarily used when shades of light are used to create colors
-* RGB         - The RGB color model in which the red, green and blue primary colors of light are added together in various ways to reproduce a broad array of colors.
+There are two methods of producing color: additive and subtractive. Additive, primarily used when shades of light are used to create colors,
 
-* Subtractive - Used when white light, such as sunlight, reflects off an object
+* RGB         - Red, green and blue primary colors of light are added together in various ways to reproduce a broad array of colors.
+
+Subtractive, Used when white light, such as sunlight, reflects off an object. 
+
 * CMYK        - Subtractive color model
 * CMY         - Subtractive color model in which cyan, magenta and yellow pigments or dyes are added together
 * RYB         - Subtractive color model used in art and applied design in which red, yellow and blue pigments are considered primary colors
