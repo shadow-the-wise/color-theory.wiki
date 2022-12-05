@@ -39,12 +39,24 @@ By combining primary colors, you can create every other possible hue. Mixing two
 Secondary colors are colors formed from mixing two prime colors equally. For example,
 
 <img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; red (primary)
+
+<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/orange.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; orange - red and yellow
 
 <img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; yellow (primary)
+
+<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
 alt="drawing" height="25px" width="25px" align="center" /> &nbsp;&nbsp; green - blue and yellow
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; blue (primary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/purple.png"
