@@ -29,7 +29,14 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; white
 To form a color with RGB, three light beams must be superimposed (for example by emission from a black screen or by reflection from a white screen). Each of the three beams is called a component of that color, and each of them can have an arbitrary intensity, from fully off to fully on, in the mixture.
 
 
-The RGB color model is additive in the sense that the three light beams are added together, and their light spectra add, wavelength for wavelength, to make the final color spectrum. This is essentially opposite to the subtractive color model, particularly the CMY color model, that applies to paints, inks, dyes, and other substances whose color depends on reflecting the light under which we see them. Because of these properties, the three colors create white, this is in stark contrast to physical colors, such as dyes which create black when mixed.
+The RGB color model is additive in the sense that the three light beams are added together, and their light spectra add, wavelength for wavelength, to make the final color spectrum. 
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/RGB.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; 
+
+
+This is essentially opposite to the subtractive color model, particularly the CMY color model, that applies to paints, inks, dyes, and other substances whose color depends on reflecting the light under which we see them. Because of these properties, the three colors create white, this is in stark contrast to physical colors, such as dyes which create black when mixed.
 
 Zero intensity for each component gives the darkest color (no light, considered the black), and full intensity of each gives a white; the quality of this white depends on the nature of the primary light sources, but if they are properly balanced, the result is a neutral white matching the system's white point. When the intensities for all the components are the same, the result is a shade of gray, darker or lighter depending on the intensity. When the intensities are different, the result is a colorized hue, more or less saturated depending on the difference of the strongest and weakest of the intensities of the [primary color](https://en.wikipedia.org/wiki/Primary_color)s employed.
 
