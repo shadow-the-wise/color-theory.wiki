@@ -1,5 +1,9 @@
 There are three color properties, hue, value and saturation. So what’s the Difference Between Hue, vale and saturation?
 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel-tts.png"
+alt="drawing" height="300px" width="100%" align="center" />
+
 ## Hue
 
 The Hue is a pure range of colors, the three primary colours (red, blue, and yellow) the three secondary colours (orange, green, and purple) as well as the six tertiary colors yellow-orange, red-orange, red-violet, blue-violet, blue-green yellow-green. These colors are pure meaning white or black have not been mixed in with them. Black, white and gray are not considered a Hue and are not a part of the color wheel; they are defined as neutral colors. A Hue contains no added black, white, or gray.
