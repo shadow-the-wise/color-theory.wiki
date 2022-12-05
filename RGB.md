@@ -23,7 +23,7 @@ Additive color mixing: projecting primary color lights on a white surface shows 
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/RGB.png"
-alt="drawing" height="300px" width="25%" align="center" /> &nbsp; &nbsp; 
+alt="drawing" height="300px" width="40%" align="center" /> &nbsp; &nbsp; 
 
 The combination of all three primaries in equal intensities makes white. 
 
