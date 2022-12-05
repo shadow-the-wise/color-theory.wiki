@@ -12,7 +12,10 @@ So the easy way to remember the difference between additive and subtractive colo
 
 ## Additive vs. Subtractive Color
 
-There are two methods of producing color: additive and subtractive. The additive color mode is primarily used when shades of light are used to create colors, while the subtractive mode is used when white light, such as sunlight, reflects off an object. Confused yet? Let’s jump in.
+There are two methods of producing color: additive and subtractive. 
+
+* Additive    - primarily used when shades of light are used to create colors
+* Subtractive - Used when white light, such as sunlight, reflects off an object.
 
 ## Additive Color (RGB)
 
