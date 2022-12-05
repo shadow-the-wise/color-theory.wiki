@@ -12,10 +12,13 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; green
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; blue
 
-RGB refers to a system for representing the colors to be used on a computer display. Red, green, and blue can be combined in various proportions to obtain any color in the visible spectrum. Levels of R, G, and B can each range from 0 to 100 percent of full intensity. Each level is represented by the range of decimal numbers from 0 to 255 (256 levels for each color), equivalent to the range of:
+RGB refers to a system for representing the colors to be used on a computer display. Red, green, and blue can be combined in various proportions to obtain any color in the visible spectrum. Levels of R, G, and B can each range from 0 to 100 percent of full intensity. Each level is represented by the range of decimal numbers from 0 to 255 (256 levels for each color). This is a spectrum of color from white to black and equivalent to the range of: 
 
     binary numbers from 00000000 to 11111111 
     hexadecimal 00 to FF
+
+    black - Red=0,   Green=0,   and Blue=0
+    White - Red=255, Grenn=255, and Blue=255
 
 The total number of available colors is 
 
@@ -24,11 +27,6 @@ The total number of available colors is
 The format of the RGB nomenclature is: 
 
     RGB(255,255,255)
-
-This is a spectrum of color scale from white to black:
-
-    black - Red=0,   Green=0,   and Blue=0
-    White - Red=255, Grenn=255, and Blue=255
 
 The first block represent the red level, the second the green level and the last digits represent the blue level. 
 
