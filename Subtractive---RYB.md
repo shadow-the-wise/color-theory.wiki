@@ -39,7 +39,7 @@ By combining primary colors, you can create every other possible hue.
 
 Mixing two primary colors gives you a third, entirely new color (a secondary color).  When mixing primary colors it is important to mix an equal amount of both colors, creating a pure hue that you can then alter. 
 
-### tertiary Color
+### Tertiary Color
 
 Tertiary colors are the resulting color formed when an equal amount of a (primary) and a (secondary) color are mixed. The primary and secondary color must be beside each other on the color wheel. For example, a mixture of 50-percent red and 50-percent orange would result in the tertiary color of vermillion. 
 
