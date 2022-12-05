@@ -66,10 +66,10 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yellow
 Every secondary color is the complement of one primary color on the color wheel:
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; complements &nbsp; &nbsp;<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
-alt="drawing" height="24px" width="24px" align="center" /> 
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
+alt="drawing" height="24px" width="24px" align="center" />
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/magenta.png"
@@ -78,10 +78,10 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/gr
 alt="drawing" height="24px" width="24px" align="center" /> 
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; complements &nbsp; &nbsp;<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
-alt="drawing" height="24px" width="24px" align="center" />
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
+alt="drawing" height="24px" width="24px" align="center" /> 
 
 When all the primary colors are mixed in equal intensities, the result is [white](https://en.wikipedia.org/wiki/White).
 
