@@ -20,7 +20,6 @@ Two colors that are on opposite sides of the color wheel. This combination provi
 
 ### Monochromatic
 
-
 Monochromatic colors are all the colors ([tones, tints, and shades](https://en.wikipedia.org/wiki/Tint,_shade_and_tone)) of a single [hue](https://en.wikipedia.org/wiki/Hue).
 
 Monochromatic color schemes are derived from a single base hue and extended using its shades, tones and tints. 
