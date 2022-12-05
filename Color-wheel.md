@@ -1,7 +1,6 @@
 
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel.png"
-alt="drawing" height="400px" width="50%" align="center" />
+
+<div width="20%" float="left">
 
 #### Primary
 
@@ -13,8 +12,11 @@ alt="drawing" height="400px" width="50%" align="center" />
 
 * Green
 * Orange
-* 
-
+* Purple
+</div>
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel.png"
+alt="drawing" height="400px" width="50%" align="center" float="left" />
 
 ## Trichromatic model
 
