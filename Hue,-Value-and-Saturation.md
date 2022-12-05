@@ -22,7 +22,7 @@ The Hue is a pure range of colors, the three primary colours (red, blue, and yel
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tint.png"
-alt="drawing" height="300px" width="100%" align="center" />
+alt="drawing" height="200px" width="40%" align="center" />
 
 Color Theory defines a True Tint as any Hue or mixture of pure colors<a href="#pure_color" id="pure_color_ref"><sup>[1]</sup></a> with only White added. A Tint is sometimes also called a Pastel. 
 
@@ -34,7 +34,7 @@ Therefore a Tint can range from slightly lighter than your original color, all t
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shade.png"
-alt="drawing" height="300px" width="100%" align="center" />
+alt="drawing" height="200px" width="40%" align="center" />
 
 Color Theory defines a True Shade​ as any pure Hue or mixture of pure colors<a href="#pure_color" id="pure_color_ref"><sup>[1]</sup></a> with only Black added. It contains absolutely no White or Gray. A Shade darkens the color. 
 
