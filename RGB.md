@@ -33,6 +33,7 @@ The RGB color model is additive in the sense that the three light beams are adde
 
 Zero intensity for each component gives the darkest color (no light, considered the black), and full intensity of each gives a white; the quality of this white depends on the nature of the primary light sources, but if they are properly balanced, the result is a neutral white matching the system's white point. When the intensities for all the components are the same, the result is a shade of gray, darker or lighter depending on the intensity. When the intensities are different, the result is a colorized hue, more or less saturated depending on the difference of the strongest and weakest of the intensities of the [primary color](https://en.wikipedia.org/wiki/Primary_color)s employed.
 
+
 When one of the components has the strongest intensity, the color is a hue near this primary color 
 
 * red-ish
@@ -87,7 +88,6 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cy
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; cyan complements red
-
 
 When all the primary colors are mixed in equal intensities, the result is [white](https://en.wikipedia.org/wiki/White).
 
