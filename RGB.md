@@ -50,6 +50,8 @@ alt="drawing" height="300px" width="40%" align="center" /> &nbsp; &nbsp;
 
 This is essentially opposite to the subtractive color model, particularly the CMY color model, that applies to paints, inks, dyes, and other substances whose color depends on reflecting the light under which we see them.
 
+## Primary Color
+
 When one of the components has the strongest intensity, the color is a hue near this primary color 
 
 <img
@@ -77,7 +79,6 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; magenta
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yellow 
-
 
 Every secondary color is the complement of one primary color on the color wheel:
 
