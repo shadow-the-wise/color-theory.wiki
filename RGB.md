@@ -41,7 +41,7 @@ The RGB color model is additive in the sense that the three light beams are adde
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/RGB.png"
-alt="drawing" height="300px" width="40%" align="center" /> &nbsp; &nbsp; 
+alt="drawing" height="250px" width="30%" align="center" /> &nbsp; &nbsp; 
 
 This is essentially opposite to the subtractive color model, particularly the CMY color model, that applies to paints, inks, dyes, and other substances whose color depends on reflecting the light under which we see them.
 
@@ -65,15 +65,15 @@ A secondary color is formed by the sum of two primary colors of equal intensity:
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/cyan.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; cyan
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; cyan - (blue and green)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/magenta.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; magenta
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; magenta - (blue and red)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/yellow.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yellow 
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yellow - (green and red)
 
 Every secondary color is the complement of one primary color on the color wheel:
 
@@ -94,7 +94,6 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/ye
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; complements &nbsp; &nbsp;<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
 alt="drawing" height="24px" width="24px" align="center" /> 
-
 
 The RGB [color model](https://en.wikipedia.org/wiki/Color_model) itself does not define what is meant by red, green, and blue colorimetrically, and so the results of mixing them are not specified as absolute, but relative to the primary colors. When the exact [chromaticities](https://en.wikipedia.org/wiki/Chromaticity) of the red, green, and blue primaries are defined, the color model then becomes an [absolute color space](https://en.wikipedia.org/wiki/Absolute_color_space), such as [sRGB](https://en.wikipedia.org/wiki/SRGB) or [Adobe RGB](https://en.wikipedia.org/wiki/Adobe_RGB_color_space); see [RGB color space](https://en.wikipedia.org/wiki/RGB_color_space) for more details.
 
