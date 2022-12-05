@@ -36,6 +36,14 @@ The first block represent the red level, the second the green level and the last
 
 In order to actually display the colors for all possible values, the computer display system must have 24 bits to describe the color in each [pixel](https://www.techtarget.com/whatis/definition/pixel). In display systems or modes that have fewer bits for displaying colors, an approximation of the specified color will be displayed.
 
+## Web Based
+
+In creating Web pages, the number of RGB values that are recommended for use is considerably reduced - first, by the fact that many displays can handle only 256 colors and, secondly, because PC and Mac Web browsers handle 40 of these 256 colors slightly differently. In order to ensure that your colors will be consistent on both browsers, a palette of the 216 colors common to both PC and Web browsers is recommended. Any color outside of these will be dithering (approximated).
+
+## Devise Dependent
+
+RGB is a device-dependent color model: different devices detect or reproduce a given RGB value differently, since the color elements (such as [phosphors](https://en.wikipedia.org/wiki/Phosphor) or [dyes](https://en.wikipedia.org/wiki/Dye)) and their response to the individual red, green, and blue levels vary from manufacturer to manufacturer, or even in the same device over time. Thus an RGB value does not define the same color across devices without some kind of [color management](https://en.wikipedia.org/wiki/Color_management). Color management helps to achieve the same appearance on all of these devices, provided the devices are capable of delivering the needed color intensities.
+
 
 ## Additive colors
 
@@ -83,13 +91,4 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; yellow 
 
 
 The RGB [color model](https://en.wikipedia.org/wiki/Color_model) itself does not define what is meant by red, green, and blue colorimetrically, and so the results of mixing them are not specified as absolute, but relative to the primary colors. When the exact [chromaticities](https://en.wikipedia.org/wiki/Chromaticity) of the red, green, and blue primaries are defined, the color model then becomes an [absolute color space](https://en.wikipedia.org/wiki/Absolute_color_space), such as [sRGB](https://en.wikipedia.org/wiki/SRGB) or [Adobe RGB](https://en.wikipedia.org/wiki/Adobe_RGB_color_space); see [RGB color space](https://en.wikipedia.org/wiki/RGB_color_space) for more details.
-
-## Web Based
-
-In creating Web pages, the number of RGB values that are recommended for use is considerably reduced - first, by the fact that many displays can handle only 256 colors and, secondly, because PC and Mac Web browsers handle 40 of these 256 colors slightly differently. In order to ensure that your colors will be consistent on both browsers, a palette of the 216 colors common to both PC and Web browsers is recommended. Any color outside of these will be dithering (approximated).
-
-## Devise Dependent
-
-RGB is a device-dependent color model: different devices detect or reproduce a given RGB value differently, since the color elements (such as [phosphors](https://en.wikipedia.org/wiki/Phosphor) or [dyes](https://en.wikipedia.org/wiki/Dye)) and their response to the individual red, green, and blue levels vary from manufacturer to manufacturer, or even in the same device over time. Thus an RGB value does not define the same color across devices without some kind of [color management](https://en.wikipedia.org/wiki/Color_management). Color management helps to achieve the same appearance on all of these devices, provided the devices are capable of delivering the needed color intensities.
-
 
