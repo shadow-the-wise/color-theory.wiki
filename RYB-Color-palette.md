@@ -75,9 +75,16 @@ color must be beside each other on the color wheel. For example, a mixture of 50
 tertiary color of vermillion.
 
 <img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; red (primary)
+
+<img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/vermillion.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp;
-vermillion
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; vermillion
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/orange.png"
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; orange (secondary)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/amber.png"
@@ -100,8 +107,6 @@ alt="drawing" height="24px" width="24px" align="center" /> &nbsp;&nbsp; violet
 ## Quaternary
 
 A mixture of two adjacent tertiary colors creates a quaternary or intermediate color.
-
-
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/scarlet.png"
