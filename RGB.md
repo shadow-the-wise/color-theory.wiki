@@ -1,16 +1,16 @@
-The RGB color model is an [additive](https://en.wikipedia.org/wiki/Additive_color) [color model](https://en.wikipedia.org/wiki/Color_model) in which the [red](https://en.wikipedia.org/wiki/Red), [green](https://en.wikipedia.org/wiki/Green) and [blue](https://en.wikipedia.org/wiki/Blue) [primary colors](https://en.wikipedia.org/wiki/Primary_color) of light are added together in various ways to reproduce a broad array of [colors](https://en.wikipedia.org/wiki/Color). The name of the model comes from the initials of the three [additive primary colors](https://en.wikipedia.org/wiki/Additive_primary_colors), red, green, and blue.
+The RGB color model is an [additive](https://en.wikipedia.org/wiki/Additive_color) [color model](https://en.wikipedia.org/wiki/Color_model) in which the [red](https://en.wikipedia.org/wiki/Red), [green](https://en.wikipedia.org/wiki/Green) and [blue](https://en.wikipedia.org/wiki/Blue) [primary colors](https://en.wikipedia.org/wiki/Primary_color) of light are added together in various ways to reproduce a broad array of [colors](https://en.wikipedia.org/wiki/Color). The name of the model comes from the initials of the three [additive primary colors](https://en.wikipedia.org/wiki/Additive_primary_colors).
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one red
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; red
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one green
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; green
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/blue.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; one blue
+alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; blue
 
 
 The main purpose of the RGB color model is for the sensing, representation, and display of images in electronic systems, such as televisions and computers, though it has also been used in conventional [photography](https://en.wikipedia.org/wiki/Photography). Before the [electronic age](https://en.wikipedia.org/wiki/Electronic_age), the RGB color model already had a solid theory behind it, based in [human perception of colors](https://en.wikipedia.org/wiki/Trichromacy).
