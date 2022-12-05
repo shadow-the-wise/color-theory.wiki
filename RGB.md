@@ -19,7 +19,7 @@ RGB refers to a system for representing the colors to be used on a computer disp
 
 The total number of available colors is 
 
-    256 x 256 x 256 =  16,777,216 possible colors
+    256 x 256 x 256 =  16,777,216
 
 The format of the RGB nomenclature is: 
 
