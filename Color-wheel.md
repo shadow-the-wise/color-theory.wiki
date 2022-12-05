@@ -20,19 +20,20 @@ Two colors that are on opposite sides of the color wheel. This combination provi
 
 ### Monochromatic
 
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tint-small.png"
-alt="drawing" height="50px" width="20%" align="center" />  &nbsp; Tint
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shade-small.png"
-alt="drawing" height="50px" width="20%" align="center" />  &nbsp; Shade
 
 Monochromatic colors are all the colors ([tones, tints, and shades](https://en.wikipedia.org/wiki/Tint,_shade_and_tone)) of a single [hue](https://en.wikipedia.org/wiki/Hue).
 
-Monochromatic color schemes are derived from a single base hue and extended using its shades, tones and tints. Tints are achieved by adding white and shades and tones are achieved by adding a darker color, grey or black.
+Monochromatic color schemes are derived from a single base hue and extended using its shades, tones and tints. 
 
-Three shades, tones and tints of one base color. Provides a subtle and conservative color combination. This is a versatile color combination that is easy to apply to design projects for a harmonious look.
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/tint-small.png"
+alt="drawing" height="50px" width="20%" align="center" />  &nbsp; Tint is achieved by adding white
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shade-small.png"
+alt="drawing" height="50px" width="20%" align="center" />  &nbsp; Shade is achieved by adding a black
+
+* Tone is achieved by adding grey
 
 ### Analogous
 
