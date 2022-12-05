@@ -1,4 +1,8 @@
 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel.png"
+alt="drawing" height="400px" width="50%" align="center" float="left" /> 
+
 #### Primary
 
 * Red
@@ -11,9 +15,6 @@
 * Orange
 * Purple
 
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel.png"
-alt="drawing" height="400px" width="50%" align="center" float="left" />
 
 ## Trichromatic model
 
