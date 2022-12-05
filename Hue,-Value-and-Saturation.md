@@ -4,6 +4,9 @@ There are three color properties, hue, value and saturation. So what’s the Dif
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel-tts.png"
 alt="drawing" height="400px" width="60%" align="center" />
 
+
+#### Color Wheel Key
+
 * Hue   - Pure color
 * Tint  - Hue mixed with white
 * Tone  - Hue mixed with grey
