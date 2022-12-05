@@ -27,10 +27,13 @@ The format of the RGB nomenclature is:
 
 This is a spectrum of color scale from white to black:
 
-    black R=0,   G=0,   and B=0
-    White R=255, G=255, and B=255
+    black - Red=0,   Green=0,   and Blue=0
+    White - Red=255, Grenn=255, and Blue=255
 
-The first block represent the red level; the second the green level; and the last digits represent the blue level. In order to actually display the colors for all possible values, the computer display system must have 24 bits to describe the color in each [pixel](https://www.techtarget.com/whatis/definition/pixel). In display systems or modes that have fewer bits for displaying colors, an approximation of the specified color will be displayed.
+The first block represent the red level; the second the green level; and the last digits represent the blue level. 
+TODO: how is the color selected for on each side of the slider?
+
+In order to actually display the colors for all possible values, the computer display system must have 24 bits to describe the color in each [pixel](https://www.techtarget.com/whatis/definition/pixel). In display systems or modes that have fewer bits for displaying colors, an approximation of the specified color will be displayed.
 
 In creating Web pages, the number of RGB values that are recommended for use is considerably reduced - first, by the fact that many displays can handle only 256 colors and, secondly, because PC and Mac Web browsers handle 40 of these 256 colors slightly differently. In order to ensure that your colors will be consistent on both browsers, a palette of the 216 colors common to both PC and Web browsers is recommended. Any color outside of these will be dithering (approximated).
 
