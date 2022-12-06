@@ -1,7 +1,7 @@
 ## Complementary
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/tetradic.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/complementary.png"
 alt="drawing" height="200px" width="25%" align="center" /> 
 
 
@@ -12,7 +12,7 @@ Two colors that are on opposite sides of the color wheel. This combination provi
 ## Analogous
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel-analogous.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/analogous.png"
 alt="drawing" height="150px" width="20%" align="center" /> 
 
 Three colors that are side by side on the color wheel. This color combination is versatile, but can be overwhelming. To balance an analogous color scheme, choose one dominant color, and use the others as accents.
