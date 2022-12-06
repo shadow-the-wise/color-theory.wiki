@@ -31,7 +31,7 @@ Subtractive colors start with white, i.e. with the help of #ffffff. To find subt
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/HEX.png"
-alt="drawing" height="300px" width="31%" align="left" />
+alt="drawing" height="300px" width="80%" align="center" />
 
 
 Mixing additive colors to make subtractives
