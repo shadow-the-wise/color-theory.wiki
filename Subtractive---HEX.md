@@ -34,8 +34,6 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/HEX.png"
 alt="drawing" height="300px" width="80%" align="center" />
 
 
-Mixing additive colors to make subtractives
-
 ## Shortcut in Hex 
 
 Hex numbers that use only three characters, such as #fae, imply that each ones place should match the sixteens place. Thus #fae expands to #ffaaee and #09b really means #0099bb. These shorthand codes provides brevity in code.
