@@ -29,6 +29,11 @@ Subtractive colors start with white, i.e. with the help of #ffffff. To find subt
     #ff**00**ff stands for the brightest magenta.
     #ffff**00** stands for the brightest yellow.
 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/HEX.png"
+alt="drawing" height="300px" width="31%" align="left" />
+
+
 Mixing additive colors to make subtractives
 
 ## Shortcut in Hex 
