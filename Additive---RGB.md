@@ -2,15 +2,15 @@ The RGB color model is an [additive](https://en.wikipedia.org/wiki/Additive_colo
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/red.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; red
+alt="drawing" height="200px" width="33%" align="center" /> &nbsp; &nbsp; red
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/green.png"
-alt="drawing" height="250px" width="40%" align="center" />
+alt="drawing" height="200px" width="33%" align="center" />
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/blue.png"
-alt="drawing" height="250px" width="40%" align="center" />
+alt="drawing" height="200px" width="33%" align="center" />
 
 RGB refers to a system for representing the colors to be used on a computer display. Red, green, and blue can be combined in various proportions to obtain any color in the visible spectrum. Levels of R, G, and B can each range from 0 to 100 percent of full intensity. Each level is represented by the range of decimal numbers from 0 to 255 (256 levels for each color).
 
