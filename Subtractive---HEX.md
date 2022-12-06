@@ -67,6 +67,8 @@ Diagram showing how hex affects brightness and saturation.
 | GREEN |  30  |  40  |  50  |  60  |  70  |  80  |  90  |  a0  |  b0  |  c0  |
 | BLUE  |  00  |  10  |  20  |  30  |  40  |  50  |  60  |  70  |  80  |  90  |
 
+<br>
+
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/red.png"
 alt="drawing" height="300px" width="31%" align="left" />
