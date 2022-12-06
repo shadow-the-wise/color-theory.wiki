@@ -21,7 +21,7 @@ Three colors that are side by side on the color wheel. This color combination is
 ## Triadic
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel-tri.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/tri.png"
 alt="drawing" height="150px" width="20%" align="center" /> 
 
 Three colors that are evenly spaced on the color wheel. This provides a high contrast color scheme, but less so than the complementary color combination — making it more versatile. This combination creates bold, vibrant color palettes.
@@ -30,7 +30,7 @@ Three colors that are evenly spaced on the color wheel. This provides a high con
 ## Tetradic
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-wheel-quad.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/tetradic.png"
 alt="drawing" height="150px" width="20%" align="center" /> 
 
 
