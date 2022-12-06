@@ -53,11 +53,11 @@ To brighten or darken a color, one’s inclination is often to adjust its bright
 
 A funny thing happens when we treat hex colors as if they were increments of ten. By adding one to each of the left-hand character of each pair, we raise a color’s brightness while lowering its saturation. This prevents shades of a given color from wandering too closely to pitch black or brilliant neon. Altering hex pairs retains the essence of a color.
 
-Diagram showing how hex affects brightness and saturation. By rearranging these 
+Diagram showing how hex affects brightness and saturation. 
 
-* #203000 (green tone)
-* #300020 (red tone)
-* #002030 (blue tone)
+* #203000 (base green tone)
+* #300020 (base red tone)
+* #002030 (base blue tone)
 
 |       | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  |
 | -----:|:----:| ----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|
