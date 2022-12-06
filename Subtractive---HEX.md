@@ -95,7 +95,8 @@ p { color: #393939; }
 
 While technically identical, the body of the copy is narrower, and more delicate letterforms make it visually brighter than the heading. Lowering the sixteens places will make the text easier to read.
 
-HOW TO WARM UP OR COOL DOWN A BACKGROUND 
+## HOW TO WARM UP OR COOL DOWN A BACKGROUND 
+
 Neutral backgrounds may be easy to read against, but “neutral” doesn’t have to mean “bland”. Adjusting the first and last byte can make a background subtly warmer or cooler.
 
 Examples with slight background color variations
