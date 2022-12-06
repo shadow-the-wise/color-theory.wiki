@@ -55,6 +55,12 @@ A funny thing happens when we treat hex colors as if they were increments of ten
 
 Diagram showing how hex affects brightness and saturation
 
+| hex |       |      |
+| --- |:-----:| ----:|
+|  20 |  30   |  40  |      
+|  30 |  40   |  50  |  
+|  00 |  10   |  20  |
+
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/red.png"
 alt="drawing" height="300px" width="33.3%" align="left" />
