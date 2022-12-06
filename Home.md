@@ -14,13 +14,13 @@ They use color theory. Color theory is a practical combination of art and scienc
 
 This page is a brief look at the different color models.
 
-2. [Addative RGB](https://github.com/shadow-the-wise/color-theory/wiki/Additive---RGB)
+2. [Additive RGB](https://github.com/shadow-the-wise/color-theory/wiki/Additive---RGB)
 
 Taking a look at a particular color model, RGB (red, green and blue).
 
 3. [Subtractive RYB](https://github.com/shadow-the-wise/color-theory/wiki/Subtractive---RYB)
 
-This page takes a look at another color model, RGB (red, green and blue).
+Taking a look at the RYB (red, yellow and blue) color model.
 
 4. [Color Combinations](https://github.com/shadow-the-wise/color-theory/wiki/Color-combinations)
 
