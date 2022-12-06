@@ -1,7 +1,7 @@
 ## Complementary
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/complementary.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/complimentary.png"
 alt="drawing" height="200px" width="25%" align="center" /> 
 
 
@@ -13,7 +13,7 @@ Two colors that are on opposite sides of the color wheel. This combination provi
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/analogous.png"
-alt="drawing" height="150px" width="20%" align="center" /> 
+alt="drawing" height="200px" width="25%" align="center" /> 
 
 Three colors that are side by side on the color wheel. This color combination is versatile, but can be overwhelming. To balance an analogous color scheme, choose one dominant color, and use the others as accents.
 <br>
@@ -22,7 +22,7 @@ Three colors that are side by side on the color wheel. This color combination is
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/triadic.png"
-alt="drawing" height="150px" width="20%" align="center" /> 
+alt="drawing" height="200px" width="25%" align="center" /> 
 
 Three colors that are evenly spaced on the color wheel. This provides a high contrast color scheme, but less so than the complementary color combination — making it more versatile. This combination creates bold, vibrant color palettes.
 <br>
@@ -31,7 +31,7 @@ Three colors that are evenly spaced on the color wheel. This provides a high con
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/tetradic.png"
-alt="drawing" height="150px" width="20%" align="center" /> 
+alt="drawing" height="200px" width="25%" align="center" /> 
 
 
 Four colors that are evenly spaced on the color wheel. Tetradic color schemes are bold and work best if you let one color be dominant, and use the others as accents. The more colors you have in your palette, the more difficult it is to balance.
