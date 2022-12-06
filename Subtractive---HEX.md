@@ -41,7 +41,7 @@ Hex numbers that use only three characters, such as #fae, imply that each ones p
 In most cases, one can read a hex number by ignoring every other character, because the difference between the sixteens place tells us more than the ones place. That is, it’s hard to see the difference between 41 and 42; easier to gauge is the difference between 41 and 51.
 
 
-## Diagram emphasizing the first character in each pair of characters
+## Emphasizing the first character in each pair of characters
 
 The example above has enough difference among its sixteens place to make the color easy to guess — lots of red, some blue, no green. This would provide us with a warm violet color. Tens in the second example (9, 9 and 8) are very similar. To judge this color, we need to examine the ones (7, 0, and 5). The closer a hex color’s sixteens places are, the more neutral (i.e. less saturated) it will be.
 
