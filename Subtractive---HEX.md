@@ -57,9 +57,9 @@ Diagram showing how hex affects brightness and saturation
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/red.png"
-alt="drawing" height="300px" width="33.3%" />
+alt="drawing" height="300px" width="33.3%" align="left" />
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/blue.png"
-alt="drawing" height="300px" width="33.3%" />
+alt="drawing" height="300px" width="33.3%" align="left" />
 
