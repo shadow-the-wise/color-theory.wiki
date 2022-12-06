@@ -50,7 +50,7 @@ The example above has enough difference among its sixteens place to make the col
 Make Hexadecimals Work For You [#](https://www.smashingmagazine.com/2012/10/the-code-side-of-color/#make-hexadecimals-work-for-you)
 Understanding hex colors lets designers do more than impress co-workers and clients by saying, “Ah, good shade of burgundy there.” Hex colors let designers tweak colors on the fly to improve legibility, identify elements by color in stylesheets, and develop color schemes in ways most image editors can’t.
 
-## KEEP SHADES IN CHARACTER
+## Keep Shades in Character
 
 To brighten or darken a color, one’s inclination is often to adjust its brightness. This makes a color run the gamut from murky to brilliant, but loses its character on either end of the scale. For example, below a middle green becomes decidedly black when reduced to 20% brightness. Raised to 100%, the once-neutral green gains vibrancy.
 
@@ -60,7 +60,7 @@ Diagram showing how hex affects brightness and saturation
 
 In the example above, the top set of shades appears to gain yellow or fall to black, even though it’s technically the same green hue. By changing its hex pairs, the second set appears to keep more natural shades.
 
-## FADED UNDERLINES 
+## Faded Underlines 
 
 Advertise with Smashing Magazine
 By default, browsers underline text to denote links. But thick underlines interfere with letters’ descenders. Designers can make underlines less obtrusive by scaling back hex colors. The idea is to make the tags closer to the background color, while the text itself gains contrast against the background.
@@ -81,7 +81,7 @@ Adding spans to every anchor tag can be problematic. A popular alternative is to
 
 a { text-decoration: none; border-bottom: 1px solid #aaaaff; }
 
-## BETTER BODY COPY 
+## Better Body Copy 
 
 A recurring design problem is that a specific color may be technically correct but has an unintended effect. For example, some designs call for headers and body copy to be the same color. We have to keep in mind that the thicker the strokes of large text appears, the darker the small text appears.
 
@@ -97,7 +97,7 @@ p { color: #393939; }
 
 While technically identical, the body of the copy is narrower, and more delicate letterforms make it visually brighter than the heading. Lowering the sixteens places will make the text easier to read.
 
-## HOW TO WARM UP OR COOL DOWN A BACKGROUND 
+## How to Warm up or Cool Down a Background 
 
 Neutral backgrounds may be easy to read against, but “neutral” doesn’t have to mean “bland”. Adjusting the first and last byte can make a background subtly warmer or cooler.
 
