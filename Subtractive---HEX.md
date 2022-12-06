@@ -55,11 +55,11 @@ A funny thing happens when we treat hex colors as if they were increments of ten
 
 Diagram showing how hex affects brightness and saturation
 
-|       | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  |
-| -----:|:----:| ----:|-----:|-----:|-----:|-----:|
-| RED   |  20  |  30  |  40  |  50  |  60  |  70  |
-| GREEN |  30  |  40  |  50  |  60  |  70  |  80  |
-| BLUE  |  00  |  10  |  20  |  30  |  40  |  50  |
+|       | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  |
+| -----:|:----:| ----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|
+| RED   |  20  |  30  |  40  |  50  |  60  |  70  |  80  |  90  |  a0  |  b0  |
+| GREEN |  30  |  40  |  50  |  60  |  70  |  80  |  90  |  a0  |  b0  |  c0  |
+| BLUE  |  00  |  10  |  20  |  30  |  40  |  50  |  60  |  70  |  80  |  90  |
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/red.png"
