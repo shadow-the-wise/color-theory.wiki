@@ -5,8 +5,8 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/re
 alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; red
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/24x24/green.png"
-alt="drawing" height="24px" width="24px" align="center" /> &nbsp; &nbsp; green
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/green.png"
+alt="drawing" height="24px" width="24px" align="center" />
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/blue.png"
