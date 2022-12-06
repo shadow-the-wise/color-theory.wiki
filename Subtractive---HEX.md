@@ -4,7 +4,8 @@ Hex Color
 
 Descriptions vary with personal taste and in context with other colors. We label them “indigo”, “jade”, “olive”, “tangerine”, “scarlet” or “cabaret”. What exactly is “electric lime”? Names and precise shades vary — unless you’re a computer.
 
-BREAKING HEXADECIMALS INTO MANAGEABLE BYTES [#](https://www.smashingmagazine.com/2012/10/the-code-side-of-color/#breaking-hexadecimals-into-manageable-bytes)
+## BREAKING HEXADECIMALS INTO MANAGEABLE BYTES 
+
 Pixels on back-lit screens are dark until lit by combinations of red, green, and blue. Hex numbers represent these combinations with a concise code. That code is easily broken. To make sense of #970515, we need to look at its structure:
 
 The first character # declares that this “is a hex number.” The other six are really three sets of pairs: 0–9 and a–f. Each pair controls one primary additive color.
@@ -30,12 +31,14 @@ Subtractive colors start with white, i.e. with the help of #ffffff. To find subt
 #ffff**00** stands for the brightest yellow.
 Mixing additive colors to make subtractives
 
-SHORTCUTS IN HEX 
+## SHORTCUTS IN HEX 
+
 Hex numbers that use only three characters, such as #fae, imply that each ones place should match the sixteens place. Thus #fae expands to #ffaaee and #09b really means #0099bb. These shorthand codes provides brevity in code.
 
 In most cases, one can read a hex number by ignoring every other character, because the difference between the sixteens place tells us more than the ones place. That is, it’s hard to see the difference between 41 and 42; easier to gauge is the difference between 41 and 51.
 
-React Data Grid
+## React Data Grid
+
 A React Data Grid that makes a developer’s life easier? Yes, there is one: the KendoReact Grid
 GET A DATA GRID!
 Diagram emphasizing the first character in each pair of characters
@@ -45,7 +48,8 @@ The example above has enough difference among its sixteens place to make the col
 Make Hexadecimals Work For You [#](https://www.smashingmagazine.com/2012/10/the-code-side-of-color/#make-hexadecimals-work-for-you)
 Understanding hex colors lets designers do more than impress co-workers and clients by saying, “Ah, good shade of burgundy there.” Hex colors let designers tweak colors on the fly to improve legibility, identify elements by color in stylesheets, and develop color schemes in ways most image editors can’t.
 
-KEEP SHADES IN CHARACTER
+## KEEP SHADES IN CHARACTER
+
 To brighten or darken a color, one’s inclination is often to adjust its brightness. This makes a color run the gamut from murky to brilliant, but loses its character on either end of the scale. For example, below a middle green becomes decidedly black when reduced to 20% brightness. Raised to 100%, the once-neutral green gains vibrancy.
 
 A funny thing happens when we treat hex colors as if they were increments of ten. By adding one to each of the left-hand character of each pair, we raise a color’s brightness while lowering its saturation. This prevents shades of a given color from wandering too closely to pitch black or brilliant neon. Altering hex pairs retains the essence of a color.
@@ -54,7 +58,8 @@ Diagram showing how hex affects brightness and saturation
 
 In the example above, the top set of shades appears to gain yellow or fall to black, even though it’s technically the same green hue. By changing its hex pairs, the second set appears to keep more natural shades.
 
-FADED UNDERLINES 
+## FADED UNDERLINES 
+
 Advertise with Smashing Magazine
 By default, browsers underline text to denote links. But thick underlines interfere with letters’ descenders. Designers can make underlines less obtrusive by scaling back hex colors. The idea is to make the tags closer to the background color, while the text itself gains contrast against the background.
 
@@ -74,7 +79,8 @@ Adding spans to every anchor tag can be problematic. A popular alternative is to
 
 a { text-decoration: none; border-bottom: 1px solid #aaaaff; }
 
-BETTER BODY COPY 
+## BETTER BODY COPY 
+
 A recurring design problem is that a specific color may be technically correct but has an unintended effect. For example, some designs call for headers and body copy to be the same color. We have to keep in mind that the thicker the strokes of large text appears, the darker the small text appears.
 
 Example of text that, while technically correct, appears too bright
