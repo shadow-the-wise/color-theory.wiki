@@ -64,17 +64,11 @@ alt="drawing" height="250px" width="33.3%" align="left" />
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/blue.png"
 alt="drawing" height="250px" width="33.3%" align="left" />
 
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/green.png"
-alt="drawing" height="250px" width="33.3%" align="left" />
-
 <br>
 
 ## Faded Underlines 
 
-
 In the example above, the top set of shades appears to gain yellow or fall to black, even though it’s technically the same green hue. By changing its hex pairs, the second set appears to keep more natural shades.
-
 
 Advertise with Smashing Magazine
 By default, browsers underline text to denote links. But thick underlines interfere with letters’ descenders. Designers can make underlines less obtrusive by scaling back hex colors. The idea is to make the tags closer to the background color, while the text itself gains contrast against the background.
