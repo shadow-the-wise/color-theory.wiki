@@ -59,6 +59,8 @@ Diagram showing how hex affects brightness and saturation.
 * #300020 (base red tone)
 * #002030 (base blue tone)
 
+<br>
+
 |       | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  |
 | -----:|:----:| ----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|
 | RED   |  20  |  30  |  40  |  50  |  60  |  70  |  80  |  90  |  a0  |  b0  |
