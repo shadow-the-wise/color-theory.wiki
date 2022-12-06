@@ -31,3 +31,5 @@ How colors work together.
 Exploring Hue, from tint and shade to tone and contrast.
 
 6. [Subtractive HEX](https://github.com/shadow-the-wise/color-theory/wiki/Subtractive---HEX)
+
+A cracking the HEX codes 
