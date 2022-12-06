@@ -58,15 +58,15 @@ Diagram showing how hex affects brightness and saturation
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/red.png"
-alt="drawing" height="24px" width="24px" align="center" />
+alt="drawing" height="100px" width="33.3%" align="center" />
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/blue.png"
-alt="drawing" height="24px" width="24px" align="center" />
+alt="drawing" height="100px" width="33.3%" align="center" />
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/green.png"
-alt="drawing" height="24px" width="24px" align="center" />
+alt="drawing" height="100px" width="33.3%" align="center" />
 
 In the example above, the top set of shades appears to gain yellow or fall to black, even though it’s technically the same green hue. By changing its hex pairs, the second set appears to keep more natural shades.
 
