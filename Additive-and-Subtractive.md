@@ -11,11 +11,13 @@ Every color corresponds to a specific [wavelength of visible light](https://www.
 ## Additive vs. Subtractive Color
 
 
-There are two methods of producing color: additive and subtractive. Additive, primarily used when shades of light are used to create colors,
+There are two methods of producing color: additive and subtractive. 
+
+Additive:
 
 * RGB         - Red, green and blue primary colors of light are added together in various ways to reproduce a broad array of colors.
 
-Subtractive, Used when white light, such as sunlight, reflects off an object. 
+Subtractive:
 
 * CMYK        - Subtractive color model
 * CMY         - Subtractive color model in which cyan, magenta and yellow pigments or dyes are added together
