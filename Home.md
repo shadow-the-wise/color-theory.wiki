@@ -1,3 +1,9 @@
+
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-theory-welcome.png"
+alt="drawing" height="500px" width="100%" align="center" /> 
+
 Ever wondered how designers and artists find the perfect color combination?
 
 They use color theory. Color theory is a practical combination of art and science that’s used to determine what colors look good together. 
