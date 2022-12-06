@@ -57,13 +57,15 @@ Diagram showing how hex affects brightness and saturation
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/red.png"
-alt="drawing" height="300px" width="33.3%" align="left" />
+alt="drawing" height="300px" width="33.3%" display="flex" flex="row" />
 
-sometext this is fucking nob head shit!!!
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/blue.png"
-alt="drawing" height="300px" width="33.3%" align="center" />
+alt="drawing" height="300px" width="33.3%" display="flex" flex="row" />
+
+sometext this is fucking nob head shit!!!sometext this is fucking nob head shit!!!sometext this is fucking nob head shit!!!sometext this is fucking nob head shit!!!sometext this is fucking nob head shit!!!sometext this is fucking nob head shit!!!sometext this is fucking nob head shit!!!sometext this is fucking nob head shit!!!sometext this is fucking nob head shit!!!sometext this is fucking nob head shit!!!sometext this is fucking nob head shit!!!sometext this is fucking nob head shit!!!sometext this is fucking nob head shit!!!
+
 
 <br>
 
