@@ -28,4 +28,4 @@ How colors work together.
 
 5. [Hue, Value and Saturation](https://github.com/shadow-the-wise/color-theory/wiki/Hue,-Value-and-Saturation)
 
-Exploring Hue from Tint and shade to tone and contrast.
+Exploring Hue, from tint and shade to tone and contrast.
