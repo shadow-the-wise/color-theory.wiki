@@ -55,7 +55,7 @@ A funny thing happens when we treat hex colors as if they were increments of ten
 
 Diagram showing how hex affects brightness and saturation
 
-|       | HEX  |      |      |      |      |      |
+|       | HEX  | HEX  | HEX  | HEX  | HEX  | HEX  |
 | -----:|:----:| ----:|-----:|-----:|-----:|-----:|
 | RED   |  20  |  30  |  40  |  50  |  60  |  70  |
 | GREEN |  30  |  40  |  50  |  60  |  70  |  80  |
