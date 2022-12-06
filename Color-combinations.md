@@ -2,7 +2,7 @@
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/complimentary.png"
-alt="drawing" height="200px" width="25%" align="center" /> 
+alt="drawing" height="200px" width="40%" align="center" /> 
 
 
 
