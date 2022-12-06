@@ -21,24 +21,6 @@ Subtractive, Used when white light, such as sunlight, reflects off an object.
 * CMY         - Subtractive color model in which cyan, magenta and yellow pigments or dyes are added together
 * RYB         - Subtractive color model used in art and applied design in which red, yellow and blue pigments are considered primary colors
 
-## Additive Color (RGB)
-
-Also known as RGB color, additive colors are created by mixing different amounts of light colors, primarily red, green, and blue (the primary colors of the visible light spectrum). Mixing different amounts of red, green, and blue produces three secondary colors: yellow, cyan, and magenta – the primary colors of the subtractive color mode.
-
-### rgb additive color combinations
-
-Additive colors begin as black and become white as more red, blue, or green light is added. TVs, computer monitors, and other electronics use additive color – every pixel starts as black, and take on colors that are expressed as percentage values of red, green, and blue (hence “RGB”). So when you create a design on your computer, you’re using the additive RGB color mode.
-
-
-## Subtractive Color (CMYK)
-
-Additive colors are created by adding colored light to black. On the other hand, subtractive colors are created by completely or partially absorbing (or subtracting) some light wavelengths and reflecting others.
-
-Subtractive colors begin as white. As you add filters to the white light, such as ink, this white light takes on the appearance of color. Photos, magazines, and any printed material use subtractive color.
-
-The colorful objects we see in everyday life also gain the appearance of color using a subtractive process: an object, such as a flower or a printed sheet of paper, uses colorants such as pigments, dyes, or inks to absorb portions of the white light that illuminates the object, while reflecting other portions that we then perceive as color.
-
-
 ### reference
 
 The hertz (symbol: Hz) is the unit of [frequency](https://en.wikipedia.org/wiki/Frequency) in the [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units) (SI), equivalent to one event (or [cycle](https://en.wikipedia.org/wiki/Cycle_per_second)) per [second](https://en.wikipedia.org/wiki/Second). 
