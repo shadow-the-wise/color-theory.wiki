@@ -30,7 +30,7 @@ Three colors that are evenly spaced on the color wheel. This provides a high con
 ## Tetradic
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/tetradic.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/large.png"
 alt="drawing" height="200px" width="40%" align="center" /> 
 
 
