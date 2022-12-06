@@ -33,7 +33,7 @@ Subtractive colors start with white, i.e. with the help of #ffffff. To find subt
 
 Mixing additive colors to make subtractives
 
-## SHORTCUTS IN HEX 
+## Shortcut in Hex 
 
 Hex numbers that use only three characters, such as #fae, imply that each ones place should match the sixteens place. Thus #fae expands to #ffaaee and #09b really means #0099bb. These shorthand codes provides brevity in code.
 
