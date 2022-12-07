@@ -14,7 +14,7 @@ alt="drawing" height="280px" width="40%" align="center" />
 
 ## Hue
 
-The Hue is a pure range of colors, the three primary colours 
+The Hue is a pure range of colors, the three primary colours:
 
 | RYB      | RGB      | HEX     |
 | ---------|:--------:| -------:|
@@ -22,7 +22,7 @@ The Hue is a pure range of colors, the three primary colours
 | Yellow   | Green    | Green   |
 | Blue     | Blue     | Blue    |
 
-the three secondary colours:
+The three secondary colours:
 
 | RYB      | RGB      | HEX     |
 | ---------|:--------:| -------:|
