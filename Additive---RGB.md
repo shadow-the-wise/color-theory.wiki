@@ -3,7 +3,7 @@ The RGB color model is an [additive](https://en.wikipedia.org/wiki/Additive_colo
 
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/RGB.pngg"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/RGB.png"
 alt="drawing" height="400x" width="40%" align="center" /> 
 
 
