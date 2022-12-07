@@ -4,13 +4,6 @@ There are three color properties, hue, value and saturation. So what’s the Dif
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel-tts.png"
 alt="drawing" height="280px" width="40%" align="left" />
 
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/ryb-wheel.png"
-alt="drawing" height="280px" width="40%" align="left" />
-
-<div width="100%" align="center">
-
-
 #### Color Wheel Key
 
 * Hue   - Pure color
