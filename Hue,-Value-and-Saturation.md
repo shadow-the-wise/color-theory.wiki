@@ -33,12 +33,12 @@ Six tertiary colors:
 
 | RYB           | RGB            |       HEX      |
 | --------------|:--------------:| --------------:|
-| Red-orange   | Orange          | Orange         | 
+| Red-orange    | Orange         | Orange         | 
 | Yellow-orange | Yellow-Green   | Yellow-Green   |
 | Yellow-green  | Cyan-Green     | Cyan-Green     |
-| Blue-green   | Cyan-Blue       | Cyan-Blue      |
-| Blue-violet  | Blue-Magenta    | Blue-Magenta   |
-| Red-violet   | Red-Magenta     | Red-Magenta    |
+| Blue-green    | Cyan-Blue      | Cyan-Blue      |
+| Blue-purple   | Blue-Magenta   | Blue-Magenta   |
+| Red-pruple    | Red-Magenta    | Red-Magenta    |
 
  These colors are pure meaning white or black have not been mixed in with them. Black, white and gray are not considered a Hue and are not a part of the color wheel; they are defined as neutral colors. A Hue contains no added black, white, or gray.
 
