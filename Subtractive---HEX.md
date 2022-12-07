@@ -22,6 +22,10 @@ Being mathematical, computer-friendly codes, hex numbers are strings full of pat
     #00ff00 stands for the brightest green.
     #0000ff stands for the brightest blue.
 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/HEX-1.png"
+alt="drawing" height="300px" width="80%" align="center" />
+
 Subtractive colors start with white, i.e. with the help of #ffffff. To find subtractive primaries, change each pair to 00:
 
     #ffffff is white, the starting point. 
@@ -30,7 +34,7 @@ Subtractive colors start with white, i.e. with the help of #ffffff. To find subt
     #ffff00 stands for the brightest yellow.
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/HEX.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/HEX-2.png"
 alt="drawing" height="300px" width="80%" align="center" />
 
 
