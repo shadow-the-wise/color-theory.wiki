@@ -5,7 +5,7 @@ src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel-tt
 alt="drawing" height="280px" width="40%" align="center" />
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/ryb-wheel.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/ryb-wheel.png"
 alt="drawing" height="280px" width="40%" align="center" />
 
 
