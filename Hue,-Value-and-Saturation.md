@@ -15,10 +15,6 @@ alt="drawing" height="280px" width="40%" align="center" />
 
 The Hue is a pure range of colors, the three primary colours:
 
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/failed-colors-in-a-line.png"
-alt="drawing" height="280px" width="40%" align="center" />
-
 | RYB      | RGB      | HEX     |
 | ---------|:--------:| -------:|
 | Red      | Red      | Red     |
