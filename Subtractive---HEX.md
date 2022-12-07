@@ -10,19 +10,6 @@ The first character # declares that this “is a hex number.” The other six ar
 
 Each pair can only hold two characters, but #999999 is only medium gray. To reach colors brighter than 99 with only two characters, each of the hex numbers use letters to represent the numbers over 9: What would be the 10–16 range. A, B, C, D, E, and F after 0–9 makes an even 16, not unlike jacks, queens, kings and aces in cards. 
 
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/graph/tint.png"
-alt="drawing" height="200px" width="80%" align="center" />
-
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/graph/tone.png"
-alt="drawing" height="200px" width="80%" align="center" />
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/graph/shade.png"
-alt="drawing" height="200px" width="80%" align="center" />
-
 Being mathematical, computer-friendly codes, hex numbers are strings full of patterns. For example, because 00 is a lack of primary and ff is the primary at full strength, 
 
     #000000 is black (no primaries) 
@@ -63,6 +50,18 @@ In most cases, one can read a hex number by ignoring every other character, beca
 The closer a hex colors sixteens places are, the more neutral (i.e. less saturated) it will be.
 
 Understanding hex colors lets designers do more than impress co-workers and clients by saying, “Ah, good shade of burgundy there.” Hex colors let designers tweak colors on the fly to improve legibility, identify elements by color in stylesheets, and develop color schemes in ways most image editors can’t.
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/graph/tint.png"
+alt="drawing" height="200px" width="80%" align="center" />
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/graph/tone.png"
+alt="drawing" height="200px" width="80%" align="center" />
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/graph/shade.png"
+alt="drawing" height="200px" width="80%" align="center" />
 
 ## Keep Shades in Character
 
