@@ -17,11 +17,6 @@ Being mathematical, computer-friendly codes, hex numbers are strings full of pat
 
  We can build on these to find additive and subtractive colors. Starting with black, change each pair to ff:
 
-    #000000 black, the starting point.  
-    #ff0000 brightest red.
-    #00ff00 brightest green.
-    #0000ff brightest blue.
-
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/HEX-1.png"
 alt="drawing" height="200px" width="80%" align="center" />
