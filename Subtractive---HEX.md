@@ -17,10 +17,10 @@ Being mathematical, computer-friendly codes, hex numbers are strings full of pat
 
  We can build on these to find additive and subtractive colors. Starting with black, change each pair to ff:
 
-    #000000 is black, the starting point.  
-    #ff0000 stands for the brightest red.
-    #00ff00 stands for the brightest green.
-    #0000ff stands for the brightest blue.
+    #000000 black, the starting point.  
+    #ff0000 brightest red.
+    #00ff00 brightest green.
+    #0000ff brightest blue.
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/HEX-1.png"
@@ -28,10 +28,10 @@ alt="drawing" height="200px" width="80%" align="center" />
 
 Subtractive colors start with white, i.e. with the help of #ffffff. To find subtractive primaries, change each pair to 00:
 
-    #ffffff is white, the starting point. 
-    #00ffff stands for the brightest cyan.
-    #ff00ff stands for the brightest magenta.
-    #ffff00 stands for the brightest yellow.
+    #ffffff white, the starting point. 
+    #00ffff brightest cyan.
+    #ff00ff brightest magenta.
+    #ffff00 brightest yellow.
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/HEX-2.png"
