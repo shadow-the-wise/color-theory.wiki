@@ -1,8 +1,8 @@
-## The Science Behind RYB Color Theory
+## Visible Light
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/light.png"
-alt="drawing" height="200px" width="60%" align="center" />
+alt="drawing" height="200px" width="80%" align="center" />
 
 Light is made up of energy waves that are grouped together on a spectrum called the electromagnetic energy spectrum. Our eyes can only detect a small portion of this spectrum, wavelengths from 380 to 700 nanometers, 
 
