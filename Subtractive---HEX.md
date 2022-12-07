@@ -10,6 +10,18 @@ The first character # declares that this “is a hex number.” The other six ar
 
 Each pair can only hold two characters, but #999999 is only medium gray. To reach colors brighter than 99 with only two characters, each of the hex numbers use letters to represent the numbers over 9: What would be the 10–16 range. A, B, C, D, E, and F after 0–9 makes an even 16, not unlike jacks, queens, kings and aces in cards. 
 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/chart/tint.png"
+alt="drawing" height="200px" width="80%" align="center" />
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/chart/tone.png"
+alt="drawing" height="200px" width="80%" align="center" />
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/chart/shade.png"
+alt="drawing" height="200px" width="80%" align="center" />
+
 Being mathematical, computer-friendly codes, hex numbers are strings full of patterns. For example, because 00 is a lack of primary and ff is the primary at full strength, 
 
     #000000 is black (no primaries) 
