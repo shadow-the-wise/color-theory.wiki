@@ -2,7 +2,7 @@ There are three color properties, hue, value and saturation. So what’s the Dif
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel-tts.png"
-alt="drawing" height="280px" width="40%" align="left" />
+alt="drawing" height="280px" width="40%" align="center" />
 
 #### Color Wheel Key
 
