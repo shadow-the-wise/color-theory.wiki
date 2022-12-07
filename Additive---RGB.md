@@ -38,5 +38,5 @@ The first block represent the red level, the second the green level and the last
 In order to actually display the colors for all possible values, the computer display system must have 24 bits to describe the color in each [pixel](https://www.techtarget.com/whatis/definition/pixel). In display systems or modes that have fewer bits for displaying colors, an approximation of the specified color will be displayed.
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/HEX-Grid"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/HEX-Grid.png"
 alt="drawing" height="240px" width="80%" align="center" />
