@@ -47,7 +47,7 @@ In most cases, one can read a hex number by ignoring every other character, beca
 
 ## Emphasizing the first character in each pair of characters
 
-The example above has enough difference among its sixteens place to make the color easy to guess — lots of red, some blue, no green. This would provide us with a warm violet color. Tens in the second example (9, 9 and 8) are very similar. To judge this color, we need to examine the ones (7, 0, and 5). The closer a hex color’s sixteens places are, the more neutral (i.e. less saturated) it will be.
+The closer a hex colors sixteens places are, the more neutral (i.e. less saturated) it will be.
 
 Understanding hex colors lets designers do more than impress co-workers and clients by saying, “Ah, good shade of burgundy there.” Hex colors let designers tweak colors on the fly to improve legibility, identify elements by color in stylesheets, and develop color schemes in ways most image editors can’t.
 
