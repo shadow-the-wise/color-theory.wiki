@@ -51,19 +51,19 @@ The closer a hex colors sixteens places are, the more neutral (i.e. less saturat
 
 Understanding hex colors lets designers do more than impress co-workers and clients by saying, “Ah, good shade of burgundy there.” Hex colors let designers tweak colors on the fly to improve legibility, identify elements by color in stylesheets, and develop color schemes in ways most image editors can’t.
 
-### tint
+### tint (primary color mixed with white)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/graph/tint.png"
 alt="drawing" height="200px" width="80%" align="center" />
 
-### tone
+### tone (primary color mixed with grey)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/graph/tone.png"
 alt="drawing" height="200px" width="80%" align="center" />
 
-### shade
+### shade (primary color mixed with black)
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/graph/shade.png"
