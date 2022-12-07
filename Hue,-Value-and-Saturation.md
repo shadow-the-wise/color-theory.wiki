@@ -14,7 +14,20 @@ alt="drawing" height="280px" width="40%" align="center" />
 
 ## Hue
 
-The Hue is a pure range of colors, the three primary colours (red, blue, and yellow) the three secondary colours (orange, green, and purple) as well as the six tertiary colors yellow-orange, red-orange, red-violet, blue-violet, blue-green yellow-green. These colors are pure meaning white or black have not been mixed in with them. Black, white and gray are not considered a Hue and are not a part of the color wheel; they are defined as neutral colors. A Hue contains no added black, white, or gray.
+The Hue is a pure range of colors, the three primary colours 
+
+| RYB      | RGB      | HEX     |
+| ---------|:--------:| -------:|
+| primary  |
+| Red      | Red      | Red     |
+| Yellow   | Green    | Green   |
+| Blue     | Blue     | Blue    |
+| secondary|
+| green    | Cyan     | Cyan    |
+| Orange   | Yellow   | Yellow  |
+| Purpe    | Magenta  | Magenta |
+
+(red, blue, and yellow) the three secondary colours (orange, green, and purple) as well as the six tertiary colors yellow-orange, red-orange, red-violet, blue-violet, blue-green yellow-green. These colors are pure meaning white or black have not been mixed in with them. Black, white and gray are not considered a Hue and are not a part of the color wheel; they are defined as neutral colors. A Hue contains no added black, white, or gray.
 
 ## Value
 
