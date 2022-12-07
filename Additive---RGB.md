@@ -4,7 +4,7 @@ The RGB color model is an [additive](https://en.wikipedia.org/wiki/Additive_colo
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/RGB.png"
-alt="drawing" height="400x" width="40%" align="center" /> 
+alt="drawing" height="350x" width="40%" align="center" /> 
 
 
 RGB refers to a system for representing the colors to be used on a computer display. Red, green, and blue can be combined in various proportions to obtain any color in the visible spectrum. Levels of R, G, and B can each range from 0 to 100 percent of full intensity. Each level is represented by the range of decimal numbers from 0 to 255 (256 levels for each color).
