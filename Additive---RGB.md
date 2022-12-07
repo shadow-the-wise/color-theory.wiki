@@ -39,4 +39,4 @@ In order to actually display the colors for all possible values, the computer di
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/HEX-Grid.png"
-alt="drawing" height="240px" width="80%" align="center" />
+alt="drawing" height="400px" width="80%" align="center" />
