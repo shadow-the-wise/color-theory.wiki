@@ -1,4 +1,4 @@
-There are three color properties, hue, value and saturation. So what’s the Difference Between Hue, vale and saturation?
+There are three color properties, hue, value and saturation. So what’s the Difference Between Hue, vale and saturation? We will use a RYB color wheel as an example.
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel-tts.png"
