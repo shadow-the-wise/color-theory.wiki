@@ -1,7 +1,7 @@
 ## The Science Behind RYB Color Theory
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/light.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/scale-of-light.png"
 alt="drawing" height="300px" width="100%" align="center" />
 
 Light is made up of energy waves that are grouped together on a spectrum called the electromagnetic energy spectrum. Our eyes can only detect a small portion of this spectrum, wavelengths from 380 to 700 nanometers, which we call the “visible light spectrum”. At one end of the visible light spectrum are shorter electromagnetic waves that we perceive as blue; on the other end of the spectrum are longer waves that we perceive as red. Beyond these visible limits are shorter wavelengths such as ultraviolet light and x-rays, and longer wavelengths like infrared radiation and radio waves. 
