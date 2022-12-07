@@ -1,5 +1,4 @@
-## Visible Light
-
+## The Science Behind RYB Color Theory
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/light.png"
 alt="drawing" height="200px" width="80%" align="center" />
