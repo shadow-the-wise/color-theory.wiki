@@ -1,3 +1,16 @@
+## Color Table
+
+<p align="center">
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/color-mix.png"
+alt="drawing" height="350px" width="100%" align="center" />
+
+</p>
+
+<br>
+
+
 The RGB color model is an [additive](https://en.wikipedia.org/wiki/Additive_color) [color model](https://en.wikipedia.org/wiki/Color_model) in which the [red](https://en.wikipedia.org/wiki/Red), [green](https://en.wikipedia.org/wiki/Green) and [blue](https://en.wikipedia.org/wiki/Blue) [primary colors](https://en.wikipedia.org/wiki/Primary_color) of light are added together in various ways to reproduce a broad array of [colors](https://en.wikipedia.org/wiki/Color). The name of the model comes from the initials of the three [additive primary colors](https://en.wikipedia.org/wiki/Additive_primary_colors).
 
 <img
