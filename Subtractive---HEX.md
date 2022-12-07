@@ -75,11 +75,9 @@ To brighten or darken a color, one’s inclination is often to adjust its bright
 
 A funny thing happens when we treat hex colors as if they were increments of ten. By adding one to each of the left-hand character of each pair, we raise a color’s brightness while lowering its saturation. This prevents shades of a given color from wandering too closely to pitch black or brilliant neon. Altering hex pairs retains the essence of a color.
 
-Diagram showing how hex affects brightness and saturation. 
-
-* #203000 (base green tone)
-* #300020 (base red tone)
-* #002030 (base blue tone)
+    #203000 (base green tone)
+    #300020 (base red tone)
+    #002030 (base blue tone)
 
 <br>
 
@@ -88,18 +86,3 @@ Diagram showing how hex affects brightness and saturation.
 | RED   |  20  |  30  |  40  |  50  |  60  |  70  |  80  |  90  |  a0  |  b0  |
 | GREEN |  30  |  40  |  50  |  60  |  70  |  80  |  90  |  a0  |  b0  |  c0  |
 | BLUE  |  00  |  10  |  20  |  30  |  40  |  50  |  60  |  70  |  80  |  90  |
-
-<br>
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/red.png"
-alt="drawing" height="300px" width="31%" align="left" />
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/blue.png"
-alt="drawing" height="300px" width="31%" align="left" />
-
-<img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shaders/green.png"
-alt="drawing" height="300px" width="31%" align="left" />
-
