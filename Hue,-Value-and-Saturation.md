@@ -29,6 +29,8 @@ The three secondary colours:
 | Orange        | Yellow         | Yellow         |
 | Purple        | Magenta        | Magenta        | 
 
+Six tertiary colors: 
+
 | RYB           | RGB            |       HEX      |
 | --------------|:--------------:| --------------:|
 | Red-orange   | Orange          | Orange         | 
@@ -38,11 +40,7 @@ The three secondary colours:
 | Blue-violet  | Blue-Magenta    | Blue-Magenta   |
 | Red-violet   | Red-Magenta     | Red-Magenta    |
 
-
-
-Red-Orange, Yellow-Orange, Yellow-Green, Blue-Green, Blue-Violet, Red-Violet,
-
-As well as the six tertiary colors yellow-orange, red-orange, red-violet, blue-violet, blue-green yellow-green. These colors are pure meaning white or black have not been mixed in with them. Black, white and gray are not considered a Hue and are not a part of the color wheel; they are defined as neutral colors. A Hue contains no added black, white, or gray.
+ These colors are pure meaning white or black have not been mixed in with them. Black, white and gray are not considered a Hue and are not a part of the color wheel; they are defined as neutral colors. A Hue contains no added black, white, or gray.
 
 ## Value
 
