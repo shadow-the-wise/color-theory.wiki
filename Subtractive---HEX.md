@@ -23,11 +23,6 @@ alt="drawing" height="200px" width="80%" align="center" />
 
 Subtractive colors start with white, i.e. with the help of #ffffff. To find subtractive primaries, change each pair to 00:
 
-    #ffffff white, the starting point. 
-    #00ffff brightest cyan.
-    #ff00ff brightest magenta.
-    #ffff00 brightest yellow.
-
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/HEX-2.png"
 alt="drawing" height="200px" width="80%" align="center" />
