@@ -1,4 +1,4 @@
-## Color Table
+## RYB Color Table
 
 <p align="center">
 
