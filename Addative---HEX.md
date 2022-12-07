@@ -3,13 +3,9 @@
 Pixels on back-lit screens are dark until lit by combinations of red, green, and blue. Hex numbers represent these combinations with a concise code. That code is easily broken. To make sense of #970515, we need to look at its structure:
 
 The first character # declares that this “is a hex number.” The other six are really three sets of pairs that could be either: 
-    0–9 
+`0–9` or  `a–f`
 
-or 
-
-    a–f
-
- This seems to be in order to restrict the Hex (# -- | -- | --) numbers to the smallest denomination possible. Later than nine would add an additional number (#__ __ | __ __ |__ __ |) which is much worse. Each pair then controls one primary additive color. Red, Green and Blue. The higher the numbers are, the brighter each primary color is. 
+ This seems to be in order to restrict the Hex `(# -- | -- | --)` numbers to the smallest denomination possible. Later than nine would add an additional number `(#__ __ | __ __ |__ __ |)` which is much worse. Each pair then controls one primary additive color. Red, Green and Blue. The higher the numbers are, the brighter each primary color is. 
 
 Each pair can only hold two characters, but #999999 is only medium gray. To reach colors brighter than 99 with only two characters, each of the hex numbers use letters to represent the numbers over 9: What would be the 10–16 range. A, B, C, D, E, and F after 0–9 makes an even 16, not unlike jacks, queens, kings and aces in cards. 
 
