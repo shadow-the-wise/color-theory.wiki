@@ -39,6 +39,8 @@ In order to actually display the colors for all possible values, the computer di
 
 ## RGB Primary, Secondary and Tertiary Colors
 
+<BR>
+
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/HEX-Grid.png"
 alt="drawing" height="400px" width="60%" align="center" />
