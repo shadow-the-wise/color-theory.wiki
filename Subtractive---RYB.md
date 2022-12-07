@@ -14,7 +14,7 @@ alt="drawing" height="350px" width="100%" align="center" />
 
 RYB (an abbreviation of red–yellow–blue) is a [subtractive color](https://en.wikipedia.org/wiki/Subtractive_color) model used in art and applied design in which [red](https://en.wikipedia.org/wiki/Red), [yellow](https://en.wikipedia.org/wiki/Yellow), and [blue](https://en.wikipedia.org/wiki/Blue) pigments are considered [primary colors](https://en.wikipedia.org/wiki/Primary_color). Under traditional color theory, (which some artists see as the “correct theory” whilst others use modern color theory [cym] instead).
 
-Colors are to be understood as human perceptions—not absolute qualities—of wavelengths of light. By systematically categorizing colors, we defined four groups Primary, Secondary, Tertiary and Quaternary.
+Colors are to be understood as human perceptions—not absolute qualities—of wavelengths of light. By systematically categorizing colors, we defined three groups Primary, Secondary, Tertiary (intermediate).  Quaternary colors are also named of which we have included in our chart.
 
 ## RYB Primary Colors
 
