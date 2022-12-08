@@ -33,7 +33,7 @@ Red, green, and blue are the predominant colors of the visible light spectrum. T
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/RGB.png"
 alt="drawing" height="250px" width="30%" align="center" />
 
-Every color corresponds to a specific [wavelength of visible light](https://www.color-meanings.com/visible-spectrum-overview-colors-wavelength/), measured in billionths of a meter, also known as nanometers, or nm. Since light has a constant velocity of approximately 186,000 miles per second, this also means that every color has its own frequency, measured in terahertz, abbreviated THz, or trillions of times per second. 
+Every color corresponds to a specific [wavelength of visible light](https://www.color-meanings.com/visible-spectrum-overview-colors-wavelength/), measured in nanometers, or nm. Since light has a constant velocity of approximately 186,000 miles per second, this also means that every color has its own frequency, measured in terahertz, abbreviated THz, or trillions of times per second. 
 
 The hertz (symbol: Hz) is the unit of [frequency](https://en.wikipedia.org/wiki/Frequency) in the [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units) (SI), equivalent to one event (or [cycle](https://en.wikipedia.org/wiki/Cycle_per_second)) per [second](https://en.wikipedia.org/wiki/Second). Hertz are commonly expressed in [multiples](https://en.wikipedia.org/wiki/Metric_prefix): kilohertz (103 Hz, kHz), megahertz (106 Hz, MHz), gigahertz (109 Hz, GHz), terahertz (1012 Hz, THz). 
 
