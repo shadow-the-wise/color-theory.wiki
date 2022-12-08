@@ -58,6 +58,3 @@ Subtractive:
 * CMYK        - Subtractive color model
 * CMY         - Subtractive color model in which cyan, magenta and yellow pigments or dyes are added together
 * RYB         - Subtractive color model used in art and applied design in which red, yellow and blue pigments are considered primary colors
-
-### reference
-
