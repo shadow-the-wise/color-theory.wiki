@@ -5,6 +5,8 @@ alt="drawing" height="200px" width="80%" align="center" />
 
 Light is made up of energy waves that are grouped together on a spectrum called the electromagnetic energy spectrum. Our eyes can only detect a small portion of this spectrum, wavelengths from 380 to 700 nanometers. Which we call the “visible light spectrum”.  For a sense of scale i have included a metric system chart. The base unit of the metric system for (distance) is the meter and is multiplied or divided by powers of ten to represent larger or smaller measurements. Prefixes are used to relate the relative size of the measurement with respect to the base unit. The base unit for length is the meter the table below shows all the different prefixes that could be used to express length.
 
+<br>
+
 Prefix | Measurement | Scientific Notation
 -- | -- | --
 Kilo- | 1000 m | 1 x 103 m
