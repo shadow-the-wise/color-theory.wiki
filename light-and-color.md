@@ -30,7 +30,7 @@ Red, green, and blue are the predominant colors of the visible light spectrum. T
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/RGB.png"
-alt="drawing" height="200px" width="80%" align="center" />
+alt="drawing" height="250px" width="30%" align="center" />
 
 Every color corresponds to a specific [wavelength of visible light](https://www.color-meanings.com/visible-spectrum-overview-colors-wavelength/), measured in billionths of a meter, also known as nanometers, or nm. Since light has a constant velocity of approximately 186,000 miles per second, this also means that every color has its own frequency, measured in terahertz, abbreviated THz, or trillions of times per second. 
 
