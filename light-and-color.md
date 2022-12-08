@@ -23,6 +23,8 @@ Nano- | 0.000000001 m | 1 x 10-9 m
 Pico- | 0.000000000001 m | 1 x 10-12 m
 Femto- | 0.000000000000001 m | 1 x 10-15 m
 
+## The Color Spectrum
+
 At one end of the visible light spectrum are shorter electromagnetic waves that we perceive as blue; on the other end of the spectrum are longer waves that we perceive as red. Beyond these visible limits are shorter wavelengths such as ultraviolet light and x-rays, and longer wavelengths like infrared radiation and radio waves. 
 
 Red, green, and blue are the predominant colors of the visible light spectrum. These primary colors also form the basis of the additive color mode.
