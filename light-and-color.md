@@ -3,7 +3,9 @@
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/light.png"
 alt="drawing" height="200px" width="80%" align="center" />
 
-Light is made up of energy waves that are grouped together on a spectrum called the electromagnetic energy spectrum. Our eyes can only detect a small portion of this spectrum, wavelengths from 380 to 700 nanometers. Which we call the “visible light spectrum”.  For a sense of scale i have included a metric system chart. The base unit of the metric system for (distance) is the meter and is multiplied or divided by powers of ten to represent larger or smaller measurements. Prefixes are used to relate the relative size of the measurement with respect to the base unit. The base unit for length is the meter the table below shows all the different prefixes that could be used to express length.
+Light is made up of energy waves that are grouped together on a spectrum called the electromagnetic energy spectrum. Our eyes can only detect a small portion of this spectrum, wavelengths from 380 to 700 nanometers. Which we call the “visible light spectrum”.  
+
+For a sense of scale i have included a metric system chart. The base unit of the metric system for (distance) is the meter and is multiplied or divided by powers of ten to represent larger or smaller measurements. Prefixes are used to relate the relative size of the measurement with respect to the base unit. The base unit for length is the meter the table below shows all the different prefixes that could be used to express length.
 
 <br>
 
@@ -25,6 +27,10 @@ Femto- | 0.000000000000001 m | 1 x 10-15 m
 At one end of the visible light spectrum are shorter electromagnetic waves that we perceive as blue; on the other end of the spectrum are longer waves that we perceive as red. Beyond these visible limits are shorter wavelengths such as ultraviolet light and x-rays, and longer wavelengths like infrared radiation and radio waves. 
 
 Red, green, and blue are the predominant colors of the visible light spectrum. These primary colors also form the basis of the additive color mode.
+
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/RGB.png"
+alt="drawing" height="200px" width="80%" align="center" />
 
 Every color corresponds to a specific [wavelength of visible light](https://www.color-meanings.com/visible-spectrum-overview-colors-wavelength/), measured in billionths of a meter, also known as nanometers, or nm. Since light has a constant velocity of approximately 186,000 miles per second, this also means that every color has its own frequency, measured in terahertz, abbreviated THz, or trillions of times per second. 
 
