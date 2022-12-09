@@ -49,8 +49,11 @@ The relationship between frequency and wavelength is expressed by the formul
 
       F = v / λ 
 
-Where v is speed and λ (lambda) is wavelength
+Where v is speed and λ (lambda) is wavelength.
 
+Besides using wavelength to describe the form of light, you can also use the frequency. For light there is a simple relation between the speed of light (c), wavelength (λ), and frequency (v).
+
+    v = c / λ
 
 Most of us think of color as an inherent property of an object. There’s some truth to that idea. In the same light an object will always appear to be the same color no matter how many times we look at it. But at the same time there’s more to the story. Every object absorbs and reflects light in different ways. It’s this reflected light which we’re recognizing as a color. It’s not so much that an apple is intrinsically red. Rather, an apple reflects red light. And this light is also a physical property which can be mathematically defined. 
 
