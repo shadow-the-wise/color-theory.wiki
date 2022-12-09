@@ -37,8 +37,7 @@ alt="drawing" height="250px" width="30%" align="center" />
 
 <br>
 
-Every color corresponds to a specific [wavelength of visible light](https://www.color-meanings.com/visible-spectrum-overview-colors-wavelength/), measured in nanometers, or nm. Since light has a constant velocity of approximately 186,000 miles per second, this also means that every color has its own frequency, measured in terahertz, abbreviated THz, or trillions of times per second. 
-
+Every color corresponds to a specific [wavelength of visible light](https://www.color-meanings.com/visible-spectrum-overview-colors-wavelength/), measured in nanometers, or nm. Since light has a constant velocity of approximately 186,000 miles per second, this also means that every color has its own frequency, measured in terahertz, abbreviated THz, or trillions of times per second.
 
 <br>
 
@@ -48,15 +47,13 @@ alt="drawing" height="200px" width="80%" align="center" />
 
 <br>
 
--   red (6870 Hz)
--   orange (6329 Hz)
--   yellow (5875 Hz)
--   lemon (5482 Hz)
--   green (5132 Hz)
--   turquoise (4824 Hz)
--   blue (4560 Hz)
--   indigo (4311 Hz)
--   violet (4099 Hz)
+-   Red (400 - 480 THz)
+-   Orange (480 - 510 THz)
+-   Yellow (510 - 530 Hz)
+-   Green (530 - 600 THz)
+-   Blue (600 - 670 Hz)
+-   Indigo (670 - 700 THz)
+-   Violet (700 - 750 THz)
 
 
 The hertz (symbol: Hz) is the unit of [frequency](https://en.wikipedia.org/wiki/Frequency) in the [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units) (SI), equivalent to one wave (or [cycle](https://en.wikipedia.org/wiki/Cycle_per_second)) per [second](https://en.wikipedia.org/wiki/Second). Hertz are commonly expressed in [multiples](https://en.wikipedia.org/wiki/Metric_prefix): 
