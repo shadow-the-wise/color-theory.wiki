@@ -45,21 +45,17 @@ alt="drawing" height="300px" width="80%" align="center" />
 
 <br>
 
-Besides using wavelength to describe the form of light, you can also use the frequency. For light there is a simple relation between the speed of light (c), wavelength (λ), and frequency (v).
-
-    v = c / λ
-
 Most of us think of color as an inherent property of an object. There’s some truth to that idea. In the same light an object will always appear to be the same color no matter how many times we look at it. But at the same time there’s more to the story. Every object absorbs and reflects light in different ways. It’s this reflected light which we’re recognizing as a color. It’s not so much that an apple is intrinsically red. Rather, an apple reflects red light. And this light is also a physical property which can be mathematically defined. 
 
 Light also exhibits the characteristics of waves; so, it too has a frequency. By changing this frequency, you also change the associated color of the light wave. Its wave length is a distance and measured in nanometers (nm). Its frequency is measured in hertz (Hz). The frequency range visible light exists in, is the Terahertz (THz) range. This means that every color has its own frequency within that range. 
 
 Einstein had an unexpected—and paradoxical—insight: that light from a moving source has the same velocity as light from a stationary source. For example, beams of light from a lighthouse, from a speeding car's headlights and from the lights on a supersonic jet all travel at a constant rate as measured by all observers—despite differences in how fast the sources of these beams move. Since light has a **constant** velocity (the speed of something in a given direction) of approximately 186,000 miles per second. We can measure it. 
 
-    c = λ f
+Besides using wavelength to describe the form of light, you can also use the frequency. For light there is a simple relation between the speed of light (c), wavelength (λ), and frequency (v).
 
-    c - the speed of light
-    lambda (λ) - wavelength in meters
-    f - frequency in cycles per second
+    v = c / λ
+
+The frequency equals the speed of light divided by the wavelength (lambda).
 
 <br>
 
