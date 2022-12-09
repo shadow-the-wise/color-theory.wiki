@@ -57,7 +57,7 @@ Every color corresponds to a specific [wavelength of visible light](https://www.
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/light-spectrum.png"
-alt="drawing" height="200px" width="80%" align="center" />
+alt="drawing" height="300px" width="80%" align="center" />
 
 <br>
 
