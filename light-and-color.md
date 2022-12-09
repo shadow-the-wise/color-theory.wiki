@@ -47,7 +47,15 @@ There are seven pure spectral colors in the light color spectrum. In order from 
 
 <br>
 
-Every color corresponds to a specific [wavelength of visible light](https://www.color-meanings.com/visible-spectrum-overview-colors-wavelength/), measured in nanometers, or nm. Since light has a constant velocity of approximately 186,000 miles per second, this also means that every color has its own frequency, measured in terahertz, abbreviated THz, or trillions of times per second.
+Most of us think of color as an inherent property of an object. There’s some truth to that idea. In the same light an object will always appear to be the same color no matter how many times we look at it. But at the same time there’s more to the story. Every object absorbs and reflects light in different ways. It’s this reflected light which we’re recognizing as a color. It’s not so much that an apple is intrinsically red. Rather, an apple reflects red light. And this light is also a physical property which can be mathematically defined. 
+
+Every color corresponds to a specific wavelength of visible light, measured in nanometers, or nm. Since light has a constant velocity of approximately 186,000 miles per second. This means that every color has its own frequency, measured in terahertz, abbreviated THz, or trillions of times per second. Einstein had an unexpected—and paradoxical—insight: that light from a moving source has the same velocity as light from a stationary source. For example, beams of light from a lighthouse, from a speeding car's headlights and from the lights on a supersonic jet all travel at a constant rate as measured by all observers—despite differences in how fast the sources of these beams move.
+
+    c = λ f
+
+    c - the speed of light
+    lambda (λ) - wavelength in meters
+    f - frequency in cycles per second
 
 <br>
 
