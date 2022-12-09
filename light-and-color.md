@@ -49,7 +49,7 @@ Most of us think of color as an inherent property of an object. There’s some t
 
 Light also exhibits the characteristics of waves; so, it too has a frequency. By changing this frequency, you also change the associated color of the light wave. Its wave length is a distance and measured in nanometers (nm). Its frequency is measured in hertz (Hz). The frequency range visible light exists in, is the Terahertz (THz) range. This means that every color has its own frequency within that range. 
 
-Since light has a constant velocity (the speed of something in a given direction) of approximately 186,000 miles per second. We can measure it. Einstein had an unexpected—and paradoxical—insight: that light from a moving source has the same velocity as light from a stationary source. For example, beams of light from a lighthouse, from a speeding car's headlights and from the lights on a supersonic jet all travel at a constant rate as measured by all observers—despite differences in how fast the sources of these beams move.
+Einstein had an unexpected—and paradoxical—insight: that light from a moving source has the same velocity as light from a stationary source. For example, beams of light from a lighthouse, from a speeding car's headlights and from the lights on a supersonic jet all travel at a constant rate as measured by all observers—despite differences in how fast the sources of these beams move. Since light has a **constant** velocity (the speed of something in a given direction) of approximately 186,000 miles per second. We can measure it. 
 
     c = λ f
 
