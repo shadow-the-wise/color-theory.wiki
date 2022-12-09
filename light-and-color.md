@@ -60,8 +60,8 @@ alt="drawing" height="300px" width="80%" align="center" />
 The hertz (symbol: Hz) is the unit of [frequency](https://en.wikipedia.org/wiki/Frequency) in the [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units) (SI), equivalent to one wave (or [cycle](https://en.wikipedia.org/wiki/Cycle_per_second)) per [second](https://en.wikipedia.org/wiki/Second). Hertz are commonly expressed in [multiples](https://en.wikipedia.org/wiki/Metric_prefix): 
 
 *  hertz (HZ) - 1 cycle per second
-*  decahertz (DHz) - Tens of cycles per second (10₁)
-*  hectohertz (HHz) - Hundreds of cycles per second (10₂)
+*  decahertz (DaHz) - Ten cycles per second (10₁)
+*  hectohertz (hHz) - one Hundred cycles per second (10₂)
 
 #### Multiple Exponents of three
 
@@ -87,3 +87,7 @@ Subtractive:
 * CMYK        - Subtractive color model
 * CMY         - Subtractive color model in which cyan, magenta and yellow pigments or dyes are added together
 * RYB         - Subtractive color model used in art and applied design in which red, yellow and blue pigments are considered primary colors
+
+## Reference
+
+Exponent - a quantity representing the power to which a given number or expression is to be raised, usually expressed as a raised symbol beside the number or expression (e.g. 3 in 23 = 2 × 2 × 2).
