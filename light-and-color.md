@@ -45,12 +45,6 @@ alt="drawing" height="300px" width="80%" align="center" />
 
 <br>
 
-The relationship between frequency and wavelength is expressed by the formula:
-
-      F = v / λ 
-
-Where v is speed and λ (lambda) is wavelength.
-
 Besides using wavelength to describe the form of light, you can also use the frequency. For light there is a simple relation between the speed of light (c), wavelength (λ), and frequency (v).
 
     v = c / λ
