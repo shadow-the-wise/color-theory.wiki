@@ -47,7 +47,7 @@ alt="drawing" height="200px" width="80%" align="center" />
 
 <br>
 
-### Color Frequency
+## Color Frequency
 
 There are seven pure spectral colors in the light color spectrum. In order from lowest frequency to highest, they are red, orange, yellow, green, blue, indigo, and violet. 
 
