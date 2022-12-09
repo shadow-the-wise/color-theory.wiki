@@ -37,8 +37,6 @@ alt="drawing" height="250px" width="30%" align="center" />
 
 <br>
 
-Every color corresponds to a specific [wavelength of visible light](https://www.color-meanings.com/visible-spectrum-overview-colors-wavelength/), measured in nanometers, or nm. Since light has a constant velocity of approximately 186,000 miles per second, this also means that every color has its own frequency, measured in terahertz, abbreviated THz, or trillions of times per second.
-
 ## Color Frequency
 
 There are seven pure spectral colors in the light color spectrum. In order from lowest frequency to highest, they are red, orange, yellow, green, blue, indigo, and violet. 
@@ -50,6 +48,10 @@ There are seven pure spectral colors in the light color spectrum. In order from 
 -   Blue (600 - 670 Hz)
 -   Indigo (670 - 700 THz)
 -   Violet (700 - 750 THz)
+
+<br>
+
+Every color corresponds to a specific [wavelength of visible light](https://www.color-meanings.com/visible-spectrum-overview-colors-wavelength/), measured in nanometers, or nm. Since light has a constant velocity of approximately 186,000 miles per second, this also means that every color has its own frequency, measured in terahertz, abbreviated THz, or trillions of times per second.
 
 <br>
 
