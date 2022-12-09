@@ -51,11 +51,11 @@ Light also exhibits the characteristics of waves; so, it too has a frequency. By
 
 Einstein had an unexpected—and paradoxical—insight: that light from a moving source has the same velocity as light from a stationary source. For example, beams of light from a lighthouse, from a speeding car's headlights and from the lights on a supersonic jet all travel at a constant rate as measured by all observers—despite differences in how fast the sources of these beams move. Since light has a **constant** velocity (the speed of something in a given direction) of approximately 186,000 miles per second. We can measure it. 
 
-Besides using wavelength to describe the form of light, you can also use the frequency. For light there is a simple relation between the speed of light (c), wavelength (λ), and frequency (v).
 
     v = c / λ
 
-The frequency equals the speed of light divided by the wavelength (lambda).
+In the case of light, the frequency, symbolized by the Greek letter nu (ν), of any wave equals the speed of light, c, divided by the wavelength λ.
+
 
 <br>
 
