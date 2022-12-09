@@ -45,6 +45,13 @@ alt="drawing" height="300px" width="80%" align="center" />
 
 <br>
 
+The relationship between frequency and wavelength is expressed by the formula:
+
+      F = v / λ 
+
+Where v is speed and λ (lambda) is wavelength
+
+
 Most of us think of color as an inherent property of an object. There’s some truth to that idea. In the same light an object will always appear to be the same color no matter how many times we look at it. But at the same time there’s more to the story. Every object absorbs and reflects light in different ways. It’s this reflected light which we’re recognizing as a color. It’s not so much that an apple is intrinsically red. Rather, an apple reflects red light. And this light is also a physical property which can be mathematically defined. 
 
 Light also exhibits the characteristics of waves; so, it too has a frequency. By changing this frequency, you also change the associated color of the light wave. Its wave length is a distance and measured in nanometers (nm). Its frequency is measured in hertz (Hz). The frequency range visible light exists in, is the Terahertz (THz) range. This means that every color has its own frequency within that range. 
