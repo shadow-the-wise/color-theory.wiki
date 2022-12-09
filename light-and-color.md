@@ -39,7 +39,7 @@ There are seven pure spectral colors in the light color spectrum. In order from 
 
 -   (400 - 480 THz) - Red 
 -   (480 - 510 THz) - Orange 
--   (510 - 530 Hz) - Yellow 
+-   (510 - 530 THz) - Yellow 
 -   (530 - 600 THz) - Green 
 -   (600 - 670 THz) - Blue 
 -   (670 - 700 THz) - Indigo 
