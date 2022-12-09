@@ -59,9 +59,9 @@ alt="drawing" height="300px" width="80%" align="center" />
 
 The hertz (symbol: Hz) is the unit of [frequency](https://en.wikipedia.org/wiki/Frequency) in the [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units) (SI), equivalent to one wave (or [cycle](https://en.wikipedia.org/wiki/Cycle_per_second)) per [second](https://en.wikipedia.org/wiki/Second). Hertz are commonly expressed in [multiples](https://en.wikipedia.org/wiki/Metric_prefix): 
 
-*  hertz (HZ) - (1 cycle per secondHz (10₁)
-*  decahertz (DHz) - Tens of cycles per second (10 - Hz₁)
-*  hectohertz (HHz) - Hundreds of cycles per second (10 - Hz₂)
+*  hertz (HZ) - 1 cycle per second
+*  decahertz (DHz) - Tens of cycles per second (10₁)
+*  hectohertz (HHz) - Hundreds of cycles per second (10₂)
 
 #### Multiple Exponents of three
 
