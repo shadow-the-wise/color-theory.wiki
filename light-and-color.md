@@ -13,11 +13,11 @@ Prefix | Measurement | Scientific Notation
 -- | -- | --
 Kilo- | 1000 m | 1 x 103 m
 BASE | 1 m | 1 x 100 m
-Deci- | 0.1 m | 1 x 10-1 m
-Centi- | 0.01 m | 1 x 10-2 m
-Milli- | 0.001 m | 1 x 10-3 m
-Micro- | 0.000001 m | 1 x 10-6 m
-Nano- | 0.000000001 m | 1 x 10-9 m
+Deci- | 0.1 m | 1 x 10¹ m
+Centi- | 0.01 m | 1 x 10² m
+Milli- | 0.001 m | 1 x 10³ m
+Micro- | 0.000001 m | 1 x 10⁶ m
+Nano- | 0.000000001 m | 1 x 10⁹ m
 
 ## The Color Spectrum
 
