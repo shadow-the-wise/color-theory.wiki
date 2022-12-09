@@ -43,6 +43,12 @@ There are seven pure spectral colors in the light color spectrum. In order from 
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wave-and-frequency.png"
 alt="drawing" height="300px" width="80%" align="center" />
 
+The relationship between frequency and wavelength is expressed by the formula:
+￼
+    F = v/λ
+
+where v is speed and λ (lambda) is wavelength.
+
 <br>
 
 Most of us think of color as an inherent property of an object. There’s some truth to that idea. In the same light an object will always appear to be the same color no matter how many times we look at it. But at the same time there’s more to the story. Every object absorbs and reflects light in different ways. It’s this reflected light which we’re recognizing as a color. It’s not so much that an apple is intrinsically red. Rather, an apple reflects red light. And this light is also a physical property which can be mathematically defined. 
