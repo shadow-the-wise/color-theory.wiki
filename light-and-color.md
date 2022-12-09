@@ -56,8 +56,6 @@ Einstein had an unexpected—and paradoxical—insight: that light from a moving
 
 In the case of light, the frequency, symbolized by the Greek letter nu (ν), of any wave equals the speed of light, c, divided by the wavelength λ.
 
-A typical spectral line in the visible region of the spectrum has a wavelength of 5.8 × 10−5 cm; this wavelength corresponds to a frequency (ν) of 5.17 × 10¹⁴ Hz
-
 <br>
 
 <img
