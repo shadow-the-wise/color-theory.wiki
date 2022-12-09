@@ -56,6 +56,7 @@ Einstein had an unexpected—and paradoxical—insight: that light from a moving
 
 In the case of light, the frequency, symbolized by the Greek letter nu (ν), of any wave equals the speed of light, c, divided by the wavelength λ.
 
+A typical spectral line in the visible region of the spectrum has a wavelength of 5.8 × 10−5 cm; this wavelength corresponds to a frequency (ν) of 5.17 × 10¹⁴ Hz
 
 <br>
 
@@ -68,15 +69,15 @@ alt="drawing" height="300px" width="80%" align="center" />
 The hertz (symbol: Hz) is the unit of [frequency](https://en.wikipedia.org/wiki/Frequency) in the [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units) (SI), equivalent to one wave (or [cycle](https://en.wikipedia.org/wiki/Cycle_per_second)) per [second](https://en.wikipedia.org/wiki/Second). Hertz are commonly expressed in [multiples](https://en.wikipedia.org/wiki/Metric_prefix): 
 
 *  hertz (HZ) - 1 cycle per second
-*  decahertz (DaHz) - Ten cycles per second (10₁)
-*  hectohertz (hHz) - one Hundred cycles per second (10₂)
+*  decahertz (DaHz) - Ten cycles per second (10¹)
+*  hectohertz (hHz) - one Hundred cycles per second (10²)
 
 #### Multiple Exponents of three
 
-*  kilohertz (KHz) - one thousand cycles per second = 1000 (10₃)
-*  megahertz (MHz) - one million cycles per second = 1,000,000 (10₆)
-*  gigahertz (GHz) - one billion cycles per second = 1,000,000,000 (10₉ - 10₁₂)
-*  terahertz (THz) - one trillion cycles per second = 1,000,000,000,000 (10₁₂ - 10₁₅)
+*  kilohertz (KHz) - one thousand cycles per second = 1000 (10³)
+*  megahertz (MHz) - one million cycles per second = 1,000,000 (10⁶)
+*  gigahertz (GHz) - one billion cycles per second = 1,000,000,000 (10⁹ - 10¹²)
+*  terahertz (THz) - one trillion cycles per second = 1,000,000,000,000 (10¹² - 10¹⁵)
 
 One hertz simply means "one cycle per second" (typically that which is being counted is a complete cycle); 100 Hz means "one hundred cycles per second", and so on. The unit may be applied to any periodic event—for example, a clock might be said to tick at 1 Hz, or a human heart might be said to [beat](https://en.wikipedia.org/wiki/Heart_rate) at 1.2 Hz. 
 
