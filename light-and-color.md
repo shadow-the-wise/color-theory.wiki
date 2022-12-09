@@ -18,8 +18,6 @@ Centi- | 0.01 m | 1 x 10-2 m
 Milli- | 0.001 m | 1 x 10-3 m
 Micro- | 0.000001 m | 1 x 10-6 m
 Nano- | 0.000000001 m | 1 x 10-9 m
-Pico- | 0.000000000001 m | 1 x 10-12 m
-Femto- | 0.000000000000001 m | 1 x 10-15 m
 
 ## The Color Spectrum
 
