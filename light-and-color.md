@@ -12,8 +12,6 @@ For a sense of scale i have included a metric system chart. The base unit of the
 Prefix | Measurement | Scientific Notation
 -- | -- | --
 Kilo- | 1000 m | 1 x 103 m
-Hecta- | 100 m | 1 x 102 m
-Deka- | 10 m | 1 x 101 m
 BASE | 1 m | 1 x 100 m
 Deci- | 0.1 m | 1 x 10-1 m
 Centi- | 0.01 m | 1 x 10-2 m
