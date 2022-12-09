@@ -65,10 +65,10 @@ The hertz (symbol: Hz) is the unit of [frequency](https://en.wikipedia.org/wiki/
 
 #### multiple increments
 
-*  kilohertz (103 Hz, kHz)
-*  megahertz (106 Hz, MHz)
-*  gigahertz (109 Hz, GHz)
-*  terahertz (1012 Hz, THz)
+*  kilohertz ()
+*  megahertz ()
+*  gigahertz ()
+*  terahertz ()
 
 One hertz simply means "one cycle per second" (typically that which is being counted is a complete cycle); 100 Hz means "one hundred cycles per second", and so on. The unit may be applied to any periodic event—for example, a clock might be said to tick at 1 Hz, or a human heart might be said to [beat](https://en.wikipedia.org/wiki/Heart_rate) at 1.2 Hz. 
 
