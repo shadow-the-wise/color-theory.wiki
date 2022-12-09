@@ -29,3 +29,7 @@ How colors work together.
 5. [Hue, Value and Saturation](https://github.com/shadow-the-wise/color-theory/wiki/Hue,-Value-and-Saturation)
 
 Exploring Hue, from tint and shade to tone and contrast.
+
+6. [light and color](https://github.com/shadow-the-wise/color-theory/wiki/light-and-color)
+
+A look at how light works
