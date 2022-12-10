@@ -38,9 +38,7 @@ Therefore a Tint can range from slightly lighter than your original color, all t
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/shade.png"
 alt="drawing" height="200px" width="40%" align="center" />
 
-Color Theory defines a True Shade​ as any pure Hue or mixture of pure colors<a href="#pure_color" id="pure_color_ref"><sup>[1]</sup></a> with only Black added. It contains absolutely no White or Gray. A Shade darkens the color. 
-
-It remains the same Hue only a darker version. As has been noted above, even a small amount of White or Gray added to a color, transforms it into a Tone. Therefore a Shade can range from slightly darker than your original color, all the way to nearly Black with barely any of the color mixed in.
+Color Theory defines a True Shade​ as any pure Hue or mixture of pure colors<a href="#pure_color" id="pure_color_ref"><sup>[1]</sup></a> with only Black added. It contains absolutely no White or Gray. A Shade darkens the color.  Therefore a Shade can range from slightly darker than your original color, all the way to nearly Black with barely any of the color mixed in.
 
 ## Saturation / Chroma
 
