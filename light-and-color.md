@@ -81,19 +81,6 @@ One hertz simply means "one cycle per second" (typically that which is being cou
 
 Different colors involve different amounts of energy in the photons of light reflected by the color, measured in electron volts, or ev.
 
-## Additive vs. Subtractive Color
-
-There are two methods of producing color: additive and subtractive. 
-
-Additive:
-
-* RGB         - Red, green and blue primary colors of light are added together in various ways to reproduce a broad array of colors.
-
-Subtractive:
-
-* CMYK        - Subtractive color model
-* CMY         - Subtractive color model in which cyan, magenta and yellow pigments or dyes are added together
-* RYB         - Subtractive color model used in art and applied design in which red, yellow and blue pigments are considered primary colors
 
 ## Reference
 
