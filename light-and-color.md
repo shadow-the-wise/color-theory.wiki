@@ -41,7 +41,7 @@ There are seven pure spectral colors in the light color spectrum. In order from 
 
 <img
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wave-and-frequency.png"
-alt="drawing" height="300px" width="80%" align="center" />
+alt="drawing" height="400px" width="80%" align="center" />
 
 <br>
 
