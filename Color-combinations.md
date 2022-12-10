@@ -2,6 +2,11 @@
 
 ## Warm and Cold
 
+<img
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/warm-cold.png"
+alt="drawing" height="200px" width="40%" align="center" /> 
+
+
 ## Complementary
 
 <img
