@@ -9,6 +9,10 @@ alt="drawing" height="200px" width="40%" align="center" />
 Two colors that are on opposite sides of the color wheel. This combination provides a high contrast and high impact color combination – together, these colors will appear brighter and more prominent.
 <br>
 
+In colour theory complementary colours appear opposite each other on colour models such as the colour wheel. The colour complement of each primary colour (primaries are red, yellow and blue) can be obtained by mixing the two other primary colours together. So the complementary of red is green (a mix of yellow and blue); the complementary of blue is orange (a mix of red and yellow); and the complementary of yellow is violet (a mix of red and blue).
+
+Artists began to become particularly aware of the significance of complementary colours after the development of scientific colour theory in the nineteenth century. This theory played an important part in the development of [impressionism](https://www.tate.org.uk/art/art-terms/i/impressionism) and [post-Impressionism](https://www.tate.org.uk/art/art-terms/p/post-impressionism) as well as [fauvism](https://www.tate.org.uk/art/art-terms/f/fauvism) and much modern painting thereafter. The impressionists were the first to note that shadows are not neutral but are the complementary colour of the light that throws them. So yellow sunlight throws a violet shadow. This can be seen very well in [Claude Monet](https://www.tate.org.uk/art/artists/claude-monet-1652)’s [Woman Seated on a Bench](https://www.tate.org.uk/art/artworks/monet-woman-seated-on-a-bench-n04184) in the crease of her arm and the pool of shadow at her feet.
+
 ## Analogous
 
 <img
