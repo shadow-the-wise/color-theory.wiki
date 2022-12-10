@@ -1,5 +1,3 @@
-## Light Dark
-
 ## Warm and Cold
 
 <img
