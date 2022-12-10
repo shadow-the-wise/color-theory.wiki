@@ -82,7 +82,7 @@ One hertz simply means "one cycle per second" (typically that which is being cou
 Different colors involve different amounts of energy in the photons of light reflected by the color, measured in electron volts, or ev.
 
 
-## Reference
+## Definition
 
 Power denotes the repeated multiplication of a factor and the number which is raised to that base factor is the exponent. This is the main difference between power and exponent. For example, 3² is the power where 3 is the base and 2 is the exponent.
 
