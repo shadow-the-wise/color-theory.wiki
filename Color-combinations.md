@@ -13,11 +13,13 @@ alt="drawing" height="200px" width="40%" align="center" />
 
 
 
-Two colors that are on opposite sides of the color wheel. This combination provides a high contrast and high impact color combination – together, these colors will appear brighter and more prominent. The color complement of each primary colour (primaries are red, yellow and blue) can be obtained by mixing the two other primary colours together. So: 
+Two colors that are on opposite sides of the color wheel. This combination provides a high contrast and high impact color combination – together, these colors will appear brighter and more prominent. The color complement of each primary color (primaries are red, yellow and blue) can be obtained by mixing the two other primary colors together. So: 
 
 * the complementary of red is green (a mix of yellow and blue)
 * the complementary of blue is orange (a mix of red and yellow)
 * the complementary of yellow is violet (a mix of red and blue)
+
+This means that each color from the primary palate has a secondary color that is its complement. And is created by mixing the two remaining primary colors.
 
 Artists began to become particularly aware of the significance of complementary colours after the development of scientific colour theory in the nineteenth century. This theory played an important part in the development of [impressionism](https://www.tate.org.uk/art/art-terms/i/impressionism) and [post-Impressionism](https://www.tate.org.uk/art/art-terms/p/post-impressionism) and much modern painting thereafter. The impressionists were the first to note that shadows are not neutral but are the complementary colour of the light that throws them. So yellow sunlight throws a violet shadow.
 
