@@ -40,14 +40,12 @@ alt="drawing" height="200px" width="40%" align="center" />
 
 Three colors that are evenly spaced on the color wheel. This provides a high contrast color scheme, but less so than the complementary color combination — making it more versatile. This combination creates bold, vibrant color palettes.
 
-<br>
-
 ### Possible Color Combinations
 
-* Red, Yellow, Blue
-* Red-orange, Yellow-green, Blue-violet
-* Orange, Green, Violet
-* Yellow-orange, Blue-green, Red-violet.
+* Red, Yellow, Blue (primary)
+* Orange, Green, Violet (secondary)
+* Red-orange, Yellow-green, Blue-violet (tertiary)
+* Yellow-orange, Blue-green, Red-violet (tertiary)
 
 ## Tetradic
 
