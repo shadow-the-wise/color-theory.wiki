@@ -75,6 +75,6 @@ One hertz simply means "one cycle per second" (typically that which is being cou
 
 ## Definition
 
-Power denotes the repeated multiplication of a factor and the number which is raised to that base factor is the exponent. This is the main difference between power and exponent. For example, 3² is the power where 3 is the base and 2 is the exponent.
+Power denotes the repeated multiplication of a factor. The number which is raised to that base factor is the exponent. This is the main difference between power and exponent. For example, 3² is the power where 3 is the base and 2 is the exponent.
 
 Exponent - a quantity representing the power to which a given number or expression is to be raised, usually expressed as a raised symbol beside the number or expression (e.g. 3 in 2³ = 2 × 2 × 2).
