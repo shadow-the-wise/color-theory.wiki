@@ -59,7 +59,7 @@ In the case of light, the frequency, symbolized by the Greek letter nu (ν), of 
 <br>
 
 <img
-src="https://github.com/shadow-the-wise/color-theory/blob/master/images/light-spectrum.png"
+src="https://github.com/shadow-the-wise/color-theory/blob/master/images/light-spectrum2.png"
 alt="drawing" height="400px" width="80%" align="center" />
 
 ## Hertz
