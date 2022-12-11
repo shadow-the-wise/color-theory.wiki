@@ -13,10 +13,7 @@ alt="drawing" height="200px" width="40%" align="center" />
 
 
 
-Two colors that are on opposite sides of the color wheel. This combination provides a high contrast and high impact color combination – together, these colors will appear brighter and more prominent.
-<br>
-
-In colour theory complementary colours appear opposite each other on colour models such as the colour wheel. The colour complement of each primary colour (primaries are red, yellow and blue) can be obtained by mixing the two other primary colours together. So 
+Two colors that are on opposite sides of the color wheel. This combination provides a high contrast and high impact color combination – together, these colors will appear brighter and more prominent. The colour complement of each primary colour (primaries are red, yellow and blue) can be obtained by mixing the two other primary colours together. So: 
 
 * the complementary of red is green (a mix of yellow and blue)
 * the complementary of blue is orange (a mix of red and yellow)
