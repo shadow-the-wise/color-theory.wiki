@@ -17,7 +17,7 @@ Two colors that are on opposite sides of the color wheel. This combination provi
 
 * the complementary of red is green (a mix of yellow and blue)
 * the complementary of blue is orange (a mix of red and yellow)
-* the complementary of yellow is violet (a mix of red and blue)
+* the complementary of yellow is purple (a mix of red and blue)
 
 This means that each color from the primary palate has a secondary color that is its complement. And is created by mixing the two remaining primary colors.
 
