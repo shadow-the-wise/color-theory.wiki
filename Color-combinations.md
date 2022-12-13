@@ -40,7 +40,10 @@ alt="drawing" height="200px" width="40%" align="center" />
 
 Three colors that are evenly spaced on the color wheel. This provides a high contrast color scheme, but less so than the complementary color combination — making it more versatile. This combination creates bold, vibrant color palettes.
 
-The color wheel produces primary, secondary and tertiary combinations of triadic color. Each group contains (two warm)-(one cold) or (two cold)-(one warm) sets.
+The color wheel produces primary, secondary and tertiary combinations of triadic color. Each group contains sets consisting of:
+
+*  (two warm)-(one cold)
+*  (two cold)-(one warm)
 
 
 ### Possible Color Combinations
