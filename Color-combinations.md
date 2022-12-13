@@ -30,8 +30,11 @@ Artists began to become particularly aware of the significance of complementary 
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/analogous.png"
 alt="drawing" height="200px" width="40%" align="center" /> 
 
-Three colors that are side by side on the color wheel. This color combination is versatile, but can be overwhelming. To balance an analogous color scheme, choose one dominant color, and use the others as accents.
-<br>
+Three colors that are side by side on the color wheel. This color combination is versatile, but can be overwhelming. To balance an analogous color scheme, choose one dominant color, and use the others as accents. The color options are as follows:
+
+- primary, secondary and tertiary
+- primary, tertiary and tertiary
+- secondary, tertiary and tertiary
 
 ## Triadic
 
