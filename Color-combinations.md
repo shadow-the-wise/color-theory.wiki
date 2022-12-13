@@ -48,10 +48,10 @@ The color wheel produces primary, secondary and tertiary combinations of triadic
 
 ### Possible Color Combinations
 
-* Red, Yellow, Blue (primary)
-* Orange, Green, Violet (secondary)
-* Red-orange, Yellow-green, Blue-violet (tertiary)
-* Yellow-orange, Blue-green, Red-violet (tertiary)
+* Red, Yellow, Blue (primary) (warm)
+* Orange, Green, Violet (secondary) (cold)
+* Red-orange, Yellow-green, Blue-violet (tertiary) (cold)
+* Yellow-orange, Blue-green, Red-violet (tertiary) (warm)
 
 ## Tetradic
 
