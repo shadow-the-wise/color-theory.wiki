@@ -32,6 +32,8 @@ alt="drawing" height="200px" width="40%" align="center" />
 
 Three colors that are side by side on the color wheel. This color combination is versatile, but can be overwhelming. To balance an analogous color scheme, choose one dominant color, and use the others as accents. The color options are as follows:
 
+### possible combinations
+
 - primary, secondary and tertiary
 - primary, tertiary and tertiary
 - secondary, tertiary and tertiary
