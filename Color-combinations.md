@@ -4,6 +4,7 @@
 src="https://github.com/shadow-the-wise/color-theory/blob/master/images/wheel/warm-cold.png"
 alt="drawing" height="200px" width="40%" align="center" /> 
 
+The color wheel is divided in two warm and cold colors.
 
 ## Complementary
 
